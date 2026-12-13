@@ -5,7 +5,7 @@
       "name": "Cazador 1",
       "weapon": "sns",
       "weapon_label": "Espada y Escudo",
-      "mr": 70,
+      "mr": 73,
       "color": "#e07020"
     },
     {
@@ -13,33 +13,35 @@
       "name": "Cazador 2",
       "weapon": "db",
       "weapon_label": "Doble Daga",
-      "mr": 70,
+      "mr": 73,
       "color": "#2ec4b6"
     }
   ],
   "sns": {
-    "current_focus": "MR70 Offensive Guard Climber → Urgent Valstrax",
+    "current_focus": "MR73 Flor nocturna+ / Asterismo de Phecda (Lucent) → MR100",
     "progression": [
       {
         "id": "sns-mr6-raw",
-        "tier": "Ahora (MR 70)",
-        "name": "Phecda Climber Raw",
-        "weapon": "Phecda's Asterism",
-        "element": "poison/raw",
-        "why": "Mejor escalador raw MR6+. Funciona en casi todo mientras subís a MR70/100.",
+        "tier": "Ahora (MR 73)",
+        "name": "Flor nocturna+ All-Rounder",
+        "weapon": "Flor nocturna+ (o Asterismo de Phecda si ya cazaste Nargacuga Lunar)",
+        "element": "raw/affinity",
+        "why": "Phecda NO es árbol Rathian: es Nargacuga Lunar. Sin Lucent usá Flor nocturna+ u Orden Real+. Armadura Malzeno/Alloy/Anjanath/Rajang feet (Game8).",
         "armor": [
-          "Piezas MR6 accesibles (Rathalos / Teostra / Malzeno mix)",
-          "Prioriza Attack Boost, Weakness Exploit, Critical Boost",
-          "Guard 3+, Offensive Guard, Handicraft / Protective Polish"
+          "Yelmo Malzeno",
+          "Malla Aleación X",
+          "Brazales Malzeno",
+          "Faja Anjanath X",
+          "Grebas Gran Dios (Rajang)"
         ],
         "skills": [
-          "Attack Boost 4-7",
+          "Attack Boost 7",
           "Weakness Exploit 3",
           "Critical Boost 3",
-          "Critical Eye 4-7",
-          "Offensive Guard 3",
-          "Guard 3+",
-          "Handicraft / Protective Polish / Speed Sharpening"
+          "Protective Polish 3",
+          "Speed Sharpening 3",
+          "Wirebug Whisperer 3",
+          "Flinch Free 3"
         ],
         "switch_skills": [
           "Perfect Rush",
@@ -48,9 +50,11 @@
           "Destroyer Oil"
         ],
         "farm": [
-          "Investigaciones A4",
-          "Malzeno / Lunagaron / Espinas",
-          "Decoraciones Attack/Tenderizer"
+          "Nargacuga MR",
+          "Malzeno",
+          "Anjanath",
+          "Rajang",
+          "Desbloquear Lucent (TU1) para Phecda"
         ]
       },
       {
@@ -147,19 +151,21 @@
     ]
   },
   "db": {
-    "current_focus": "DB elemental MR70 (hielo primero para Valstrax)",
+    "current_focus": "DB elemental MR73 (Ventus Daora hielo / Trituradoras magma)",
     "progression": [
       {
         "id": "db-elem-climber",
-        "tier": "Ahora (MR 70)",
+        "tier": "Ahora (MR 73)",
         "name": "Elemental DB Climber",
-        "weapon": "1 arma por elemento (Magma / Mud / Discharge / Daora / Crimson Twinwing)",
+        "weapon": "Cortadoras magma+/lodo+ · Chispas déspota+ · Garras flor nívea+ · Apóstoles → Trituradoras / Ventus Daora",
         "element": "matchup",
-        "why": "DB vive del elemental. Llevar las 5 armas cambia peores hunts en faciles.",
+        "why": "Set Game8 Mid Game Elemental. Cambiá solo el arma según el briefing.",
         "armor": [
-          "Mix MR6 con Element Attack 5",
-          "Critical Eye + WEX + Crit Element",
-          "Constitution / Evade Extender / Stamina Surge"
+          "Casco Lunagaron",
+          "Tórax Aelucanth X / Rhopessa X",
+          "Brazales vero Utsu (O)",
+          "Faja Rathalos X",
+          "Grebas Lingote X"
         ],
         "skills": [
           "Element Attack 5",

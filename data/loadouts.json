@@ -1,21 +1,21 @@
 {
-  "mr": 70,
-  "cap": 70,
-  "title": "Sets actuales · MR 70",
-  "subtitle": "Post tope 70 · Anomalía A4 · prep Valstrax / MR100",
+  "mr": 73,
+  "cap": 100,
+  "title": "Sets actuales · MR 73",
+  "subtitle": "Post Gaismagorm / Valstrax · anomalía · solo Rise:Sunbreak",
   "map_image": "/img/loadout-map-center.jpg",
-  "note": "Solo builds viables YA en MR70. Sin Risen / Amatsu / Primordial todavía.",
-  "active_id": "sns-mr70",
+  "note": "Builds de escalada MR70–100 verificadas (Game8 + Kiranico). Sin Risen / Amatsu / Primordial todavía.",
+  "active_id": "sns-mr73",
   "loadouts": [
     {
-      "id": "sns-mr70",
+      "id": "sns-mr73",
       "player": "p1",
       "weapon_type": "sns",
       "weapon_label": "Espada y Escudo",
-      "name": "SnS Offensive Guard Climber",
-      "tier": "MR 70 · ahora",
-      "playstyle": "Frente, guardias, Perfect Rush, openings de cabeza",
-      "element_mode": "raw/poison",
+      "name": "SnS Flor nocturna / Phecda climber",
+      "tier": "MR 73 · ahora",
+      "playstyle": "Frente, Perfect Rush, Metsu Shoryugeki, openings",
+      "element_mode": "raw/affinity",
       "best_for": [
         "general",
         "farm",
@@ -27,28 +27,43 @@
         "poison",
         "blast"
       ],
-      "why": "Set escalador estable en MR70: raw alto, Offensive Guard y WEX. Sirve casi siempre mientras DB lleva el matchup elemental.",
+      "why": "A MR73 NO busques Phecda en Rathian: es del árbol Nargacuga Lunar. Si aún no cazaste Lucent, usá Flor nocturna+ o Espada Orden Real+. Armadura = set all-rounder de Game8 (Malzeno mix), farmable ya.",
       "weapon": {
         "slot": "weapon",
-        "name": "Phecda's Asterism",
-        "name_es": "Asterismo de Phecda",
-        "rarity": 10,
-        "element": "Poison",
-        "slots": "2-1-0",
-        "skills_on_weapon": [
-          "Attack Boost",
-          "Critical Eye"
-        ],
-        "source": "Árbol Rathian → forja MR (mats Rathian / Apex Rathian / Gold más adelante)",
+        "name": "Nightbloom+ (primary) / Phecda's Asterism (si Lucent)",
+        "name_es": "Flor nocturna+  →  Asterismo de Phecda",
+        "rarity": 9,
+        "element": "Raw 30% aff / Poison 11 (Phecda)",
+        "slots": "2-0-0 (Flor+) · 4-2 (Phecda)",
+        "skills_on_weapon": [],
+        "source": "Árbol Nargacuga: Destello nocturno → Flor nocturna → Flor nocturna+. Asterismo de Phecda se forja/mejora con mats de Nargacuga Lunar (NO Rathian).",
         "farm": [
-          "Rathian",
-          "Apex Rathian",
-          "Gold Rathian (si ya sale)",
-          "Afflicted bone/ore A4"
+          "Nargacuga MR",
+          "Nargacuga Lunar (después de Bazel hirviente + Rath plata/oro)",
+          "Anomalía A4 fang/bone"
         ],
-        "color": "#6a9a3a",
-        "color_label": "Verde veneno Phecda",
-        "rango": "R10"
+        "how_to_find": "Forja → Espada y escudo → árbol Nargacuga / Lucent. Nombre ES: Asterismo de Phecda. Si no aparece, falta desbloquear Nargacuga Lunar (MR10+ urgentes TU1).",
+        "alts": [
+          {
+            "name_es": "Flor nocturna+",
+            "when": "Sin Lucent todavía · 280 raw · 30% affin"
+          },
+          {
+            "name_es": "Espada Orden Real+",
+            "when": "Raw cómodo · amigo/Elgado · 320 raw"
+          },
+          {
+            "name_es": "Estoque de emperatriz+",
+            "when": "Árbol Rathian · veneno · si preferís ese path"
+          },
+          {
+            "name_es": "Rosa lunática",
+            "when": "Tras Gold Rathian · veneno + affin"
+          }
+        ],
+        "color": "#2a2a38",
+        "color_label": "Negro Narga / plateado Lucent",
+        "rango": "R9–R10"
       },
       "pieces": [
         {
@@ -56,71 +71,69 @@
           "label": "Casco",
           "name": "Malzeno Helm",
           "name_es": "Yelmo Malzeno",
-          "slots": "3-1-0",
+          "slots": "2-2-0",
           "armor_skills": [
             "Weakness Exploit 1",
-            "Wirebug Whisperer 1"
+            "Wirebug Whisperer 2"
           ],
-          "source": "Forja Malzeno (MR6)",
+          "source": "Forja Malzeno (historia MR5–6)",
           "farm": [
             "Malzeno",
-            "Investigación anomalía Malzeno"
+            "Anomalía Malzeno"
           ],
           "color": "#7a2f5c",
-          "color_label": "Violeta carmesí",
-          "rarity": 10,
-          "rango": "R10"
-        },
-        {
-          "slot": "chest",
-          "label": "Pechera",
-          "name": "Rathalos Mail X",
-          "name_es": "Malla Rathalos X",
-          "slots": "2-1-0",
-          "armor_skills": [
-            "Attack Boost 2",
-            "Partbreaker 1"
-          ],
-          "source": "Forja Rathalos MR",
-          "farm": [
-            "Rathalos",
-            "Apex Rathalos",
-            "A4 Rathalos"
-          ],
-          "color": "#c43b2a",
-          "color_label": "Rojo Rathalos",
+          "color_label": "Violeta carmesí Malzeno",
           "rarity": 9,
           "rango": "R9"
         },
         {
+          "slot": "chest",
+          "label": "Pechera",
+          "name": "Alloy Mail X",
+          "name_es": "Malla Aleación X",
+          "slots": "2-0-0",
+          "armor_skills": [
+            "Protective Polish 2",
+            "Speed Sharpening 2"
+          ],
+          "source": "Forja minerales MR (Alloy X)",
+          "farm": [
+            "Mining MR",
+            "Afflicted ore"
+          ],
+          "color": "#8fa0b0",
+          "color_label": "Gris metálico Alloy",
+          "rarity": 8,
+          "rango": "R8"
+        },
+        {
           "slot": "arms",
           "label": "Brazos",
-          "name": "Kaiser Vambraces",
-          "name_es": "Brazales Kaiser",
-          "slots": "2-2-0",
+          "name": "Malzeno Braces",
+          "name_es": "Brazales Malzeno",
+          "slots": "0-0-0",
           "armor_skills": [
-            "Critical Eye 3",
-            "Critical Boost 1"
+            "Attack Boost 2",
+            "Blight Resistance 1",
+            "Wirebug Whisperer 1"
           ],
-          "source": "Forja Teostra (Kaiser)",
+          "source": "Forja Malzeno",
           "farm": [
-            "Teostra",
-            "A4 Teostra"
+            "Malzeno"
           ],
-          "color": "#d4891f",
-          "color_label": "Naranja dorado Kaiser",
-          "rarity": 10,
-          "rango": "R10"
+          "color": "#7a2f5c",
+          "color_label": "Violeta carmesí Malzeno",
+          "rarity": 9,
+          "rango": "R9"
         },
         {
           "slot": "waist",
           "label": "Cintura",
           "name": "Anjanath Coil X",
           "name_es": "Faja Anjanath X",
-          "slots": "3-1-0",
+          "slots": "4-1-1",
           "armor_skills": [
-            "Attack Boost 2",
-            "Slugger 1"
+            "Attack Boost 2"
           ],
           "source": "Forja Anjanath MR",
           "farm": [
@@ -129,27 +142,27 @@
           ],
           "color": "#b8652a",
           "color_label": "Naranja Anjanath",
-          "rarity": 9,
-          "rango": "R9"
+          "rarity": 8,
+          "rango": "R8"
         },
         {
           "slot": "legs",
           "label": "Piernas",
-          "name": "Ingot Greaves X",
-          "name_es": "Grebas Lingote X",
-          "slots": "3-1-0",
+          "name": "Grand God's Peer Feet",
+          "name_es": "Grebas Gran Dios (Rajang)",
+          "slots": "1-1-1",
           "armor_skills": [
-            "Attack Boost 2",
-            "Critical Eye 1"
+            "Critical Boost 2",
+            "Flinch Free 2",
+            "Latent Power 1"
           ],
-          "source": "Forja Lingote (minerales MR)",
+          "source": "Forja Grand God's Peer · mats Rajang MR",
           "farm": [
-            "Mining outcrops MR",
-            "Afflicted ore A4",
-            "Argosy"
+            "Rajang",
+            "Furious Rajang más adelante"
           ],
-          "color": "#8fa0b0",
-          "color_label": "Gris metálico Lingote",
+          "color": "#c9a227",
+          "color_label": "Dorado/negro Rajang",
           "rarity": 9,
           "rango": "R9"
         }
@@ -157,14 +170,13 @@
       "charm": {
         "slot": "charm",
         "label": "Talismán",
-        "name": "WEX / Attack talisman",
-        "name_es": "Talismán WEX o Attack",
-        "ideal": "Weakness Exploit 2–3 · Attack 2–3 · slot 2+",
-        "source": "Melding Pot · Moonbud / anomaly meld",
+        "name": "Attack Boost talisman",
+        "name_es": "Talismán Ataque 3 + slot 2",
+        "ideal": "Attack Boost 2–3 · slot 2+",
+        "source": "Melding Pot",
         "farm": [
           "Melding",
-          "Anomaly investigations",
-          "Followers quests"
+          "Anomaly"
         ],
         "color": "#c9a227",
         "color_label": "Dorado talismán",
@@ -173,29 +185,28 @@
       },
       "jewels": [
         {
-          "id": "attack",
-          "name": "Attack Jewel 2",
-          "name_es": "Joya de Ataque 2",
-          "skill": "Attack Boost",
-          "qty": 3,
-          "priority": 1,
-          "source": "Melder / decoraciones anomalía",
-          "farm": [
-            "A4 investigations",
-            "Melding Pot"
-          ]
-        },
-        {
           "id": "tenderizer",
           "name": "Tenderizer Jewel 2",
           "name_es": "Joya Ablandadora 2",
           "skill": "Weakness Exploit",
           "qty": 2,
           "priority": 1,
-          "source": "Decoraciones MR / anomalía",
+          "source": "MR / anomalía",
           "farm": [
             "A4",
             "Melding"
+          ]
+        },
+        {
+          "id": "throttle",
+          "name": "Throttle Jewel 2",
+          "name_es": "Joya Aceleración 2",
+          "skill": "Latent Power / Protective path",
+          "qty": 1,
+          "priority": 2,
+          "source": "MR",
+          "farm": [
+            "A4"
           ]
         },
         {
@@ -203,75 +214,34 @@
           "name": "Critical Jewel 2",
           "name_es": "Joya Crítica 2",
           "skill": "Critical Boost",
-          "qty": 2,
-          "priority": 1,
-          "source": "Decoraciones MR",
-          "farm": [
-            "A4",
-            "Melding"
-          ]
-        },
-        {
-          "id": "ironwall",
-          "name": "Ironwall Jewel 2",
-          "name_es": "Joya Muralla 2",
-          "skill": "Guard",
-          "qty": 2,
-          "priority": 1,
-          "source": "Decoraciones MR",
-          "farm": [
-            "A4",
-            "Melding"
-          ]
-        },
-        {
-          "id": "guardian",
-          "name": "Guardian/Offensive Guard",
-          "name_es": "Joya Guardia Ofensiva",
-          "skill": "Offensive Guard",
-          "qty": 2,
-          "priority": 1,
-          "source": "Decoraciones MR",
-          "farm": [
-            "A4",
-            "Melding"
-          ]
-        },
-        {
-          "id": "handicraft",
-          "name": "Handicraft Jewel 3",
-          "name_es": "Joya Artesanía 3",
-          "skill": "Handicraft",
           "qty": 1,
-          "priority": 2,
-          "source": "Decoraciones MR altas",
-          "farm": [
-            "A4+",
-            "Melding"
-          ]
-        },
-        {
-          "id": "polish",
-          "name": "Razor Sharp / Protective Polish",
-          "name_es": "Filo / Barniz",
-          "skill": "Protective Polish / Razor Sharp",
-          "qty": 1,
-          "priority": 2,
-          "source": "Decoraciones MR",
+          "priority": 1,
+          "source": "MR",
           "farm": [
             "A4"
           ]
         },
         {
-          "id": "chain",
-          "name": "Chain Jewel 2",
-          "name_es": "Joya Cadena 2",
-          "skill": "Burst",
+          "id": "grinder",
+          "name": "Grinder Jewel 1",
+          "name_es": "Joya Afilado 1",
+          "skill": "Speed Sharpening",
           "qty": 1,
           "priority": 2,
-          "source": "Sunbreak decorations",
+          "source": "MR",
           "farm": [
-            "A4",
+            "Melding"
+          ]
+        },
+        {
+          "id": "brace",
+          "name": "Brace Jewel 1",
+          "name_es": "Joya Refuerzo 1",
+          "skill": "Flinch Free",
+          "qty": 1,
+          "priority": 1,
+          "source": "Dúo",
+          "farm": [
             "Melding"
           ]
         },
@@ -282,20 +252,19 @@
           "skill": "Shockproof",
           "qty": 1,
           "priority": 1,
-          "source": "Dúo obligatorio",
+          "source": "Dúo",
           "farm": [
-            "Melding",
-            "quest rewards"
+            "Melding"
           ]
         },
         {
-          "id": "flinch",
-          "name": "Brace Jewel 1",
-          "name_es": "Joya Refuerzo 1",
-          "skill": "Flinch Free",
-          "qty": 1,
-          "priority": 1,
-          "source": "Dúo",
+          "id": "defense",
+          "name": "Defense / Hard Defense",
+          "name_es": "Joya Defensa (confort)",
+          "skill": "Defense Boost",
+          "qty": 3,
+          "priority": 3,
+          "source": "Confort escalada",
           "farm": [
             "Melding"
           ]
@@ -305,94 +274,74 @@
         {
           "piece": "weapon",
           "slot_levels": [
-            2,
-            1
-          ],
-          "fill": [
-            {
-              "jewel": "Joya Artesanía 3",
-              "skill": "Handicraft",
-              "slot": 2
-            },
-            {
-              "jewel": "Joya de Ataque 2",
-              "skill": "Attack Boost",
-              "slot": 1
-            }
-          ]
-        },
-        {
-          "piece": "head",
-          "slot_levels": [
-            3,
-            1
-          ],
-          "fill": [
-            {
-              "jewel": "Joya Ablandadora 2",
-              "skill": "Weakness Exploit",
-              "slot": 3
-            },
-            {
-              "jewel": "Joya de Ataque 2",
-              "skill": "Attack Boost",
-              "slot": 1
-            }
-          ]
-        },
-        {
-          "piece": "chest",
-          "slot_levels": [
-            2,
-            1
+            2
           ],
           "fill": [
             {
               "jewel": "Joya Crítica 2",
               "skill": "Critical Boost",
               "slot": 2
-            },
-            {
-              "jewel": "Joya Antichoque 1",
-              "skill": "Shockproof",
-              "slot": 1
             }
           ]
         },
         {
-          "piece": "arms",
+          "piece": "head",
           "slot_levels": [
             2,
             2
           ],
           "fill": [
             {
-              "jewel": "Joya Muralla 2",
-              "skill": "Guard",
+              "jewel": "Joya Ablandadora 2",
+              "skill": "Weakness Exploit",
               "slot": 2
             },
             {
-              "jewel": "Joya Guardia Ofensiva 2",
-              "skill": "Offensive Guard",
+              "jewel": "Joya Ablandadora 2",
+              "skill": "Weakness Exploit",
               "slot": 2
             }
           ]
         },
         {
+          "piece": "chest",
+          "slot_levels": [
+            2
+          ],
+          "fill": [
+            {
+              "jewel": "Joya (Throttle / Attack 2)",
+              "skill": "Utility / Attack",
+              "slot": 2
+            }
+          ]
+        },
+        {
+          "piece": "arms",
+          "slot_levels": [],
+          "fill": []
+        },
+        {
           "piece": "waist",
           "slot_levels": [
-            3,
+            4,
+            1,
             1
           ],
           "fill": [
             {
-              "jewel": "Joya de Ataque 2",
-              "skill": "Attack Boost",
-              "slot": 3
+              "jewel": "Joya Defensa++ 4 / Attack",
+              "skill": "Defense o Attack",
+              "slot": 4
             },
             {
-              "jewel": "Joya Refuerzo 1",
-              "skill": "Flinch Free",
+              "jewel": "Joya Antichoque 1",
+              "skill": "Shockproof",
+              "slot": 1
+            },
+            {
+              "jewel": "Joya Defensa 1",
+              "skill": "Defense",
               "slot": 1
             }
           ]
@@ -400,18 +349,24 @@
         {
           "piece": "legs",
           "slot_levels": [
-            3,
+            1,
+            1,
             1
           ],
           "fill": [
             {
-              "jewel": "Joya Cadena 2",
-              "skill": "Burst",
-              "slot": 3
+              "jewel": "Joya Afilado 1",
+              "skill": "Speed Sharpening",
+              "slot": 1
             },
             {
-              "jewel": "Joya Crítica 2",
-              "skill": "Critical Boost",
+              "jewel": "Joya Refuerzo 1",
+              "skill": "Flinch Free",
+              "slot": 1
+            },
+            {
+              "jewel": "Joya Diversión 1 (opc)",
+              "skill": "Diversion",
               "slot": 1
             }
           ]
@@ -426,13 +381,12 @@
         "Attack Boost 7",
         "Weakness Exploit 3",
         "Critical Boost 3",
-        "Critical Eye 5–7",
-        "Offensive Guard 3",
-        "Guard 3+",
-        "Handicraft / Protective Polish",
-        "Burst 1–2 (si entra)",
-        "Shockproof 1",
-        "Flinch Free 1"
+        "Protective Polish 3",
+        "Speed Sharpening 3",
+        "Wirebug Whisperer 3",
+        "Flinch Free 3",
+        "Defense Boost (confort)",
+        "Shockproof 1 (dúo)"
       ],
       "switch_skills": [
         "Perfect Rush",
@@ -441,21 +395,19 @@
         "Destroyer Oil"
       ],
       "swap_by_element": {
-        "ice": "Si el briefing pide hielo y querés SnS elemental: Daora SnS / arma hielo MR6",
-        "water": "Arma agua MR6 vs Magnamalo / Teostra",
-        "thunder": "Arma rayo vs Narga / Mizutsune",
-        "dragon": "Arma dragón vs Malzeno / elders",
-        "fire": "Arma fuego vs Lunagaron / Barioth"
+        "note": "SnS a este MR va raw/affin. Elemental lo lleva DB.",
+        "ice": "Si querés SnS hielo puntual: árbol Daora / Kushala",
+        "dragon": "Árbol Malzeno / Valstrax para elders"
       }
     },
     {
-      "id": "db-mr70",
+      "id": "db-mr73",
       "player": "p2",
       "weapon_type": "db",
-      "weapon_label": "Doble Daga",
-      "name": "DB Elemental Climber",
-      "tier": "MR 70 · ahora",
-      "playstyle": "Demon Mode, flancos, Spiral Slash, matchup elemental",
+      "weapon_label": "Espadas dobles",
+      "name": "DB Elemental mid/MR6+",
+      "tier": "MR 73 · ahora",
+      "playstyle": "Demon Mode, flancos, Spiral Slash · cambian SOLO el arma",
       "element_mode": "elemental",
       "best_for": [
         "general",
@@ -470,33 +422,30 @@
         "ice",
         "dragon"
       ],
-      "why": "En MR70 DB debe vivir del elemental. El set de armadura es fijo; cambiás SOLO el arma según el briefing de la misión.",
+      "why": "Set armadura fijo (Game8 Mid Game Elemental). A MR73 forjá una DB por elemento; Trituradoras de magma / Ventus Daora son el techo pre-Risen.",
       "weapon": {
         "slot": "weapon",
-        "name": "Set elemental ×5",
-        "name_es": "5 armas elementales",
-        "rarity": 10,
+        "name": "Elemental DB set ×5",
+        "name_es": "5 armas elementales (cambiar según briefing)",
+        "rarity": 9,
         "element": "matchup",
-        "slots": "2-1-0 típico",
-        "skills_on_weapon": [
-          "Element Attack",
-          "Critical Eye"
-        ],
-        "source": "Una arma por elemento (prioridad de craft)",
+        "slots": "2-0-0 típico",
+        "skills_on_weapon": [],
+        "source": "Una por elemento · forja MR6 / anomalía R10",
         "farm": [
-          "Árboles elementales MR6",
-          "Afflicted mats A4",
-          "Rampage / Qurious más adelante"
+          "Árboles elementales MR",
+          "Afflicted mats A4"
         ],
         "color": "#2ec4b6",
         "color_label": "Turquesa DB",
-        "rango": "R10"
+        "rango": "R9–R10"
       },
       "weapons_by_element": [
         {
           "element": "fire",
           "label": "Fuego",
-          "name": "Magma Shredders / equivalente fuego MR6",
+          "name": "Magma Slicers+ / Magma Shredders",
+          "name_es": "Cortadoras de magma+ → Trituradoras de magma",
           "vs": [
             "Lunagaron",
             "Barioth",
@@ -504,71 +453,68 @@
           ],
           "farm": [
             "Magma Almudron",
-            "Pyre Rakna",
-            "Anomaly fire mats"
+            "Anomalía fang/shell"
           ]
         },
         {
           "element": "water",
           "label": "Agua",
-          "name": "Mud Shredders / agua MR6",
+          "name": "Mud Slicers+ / Mud Shredders",
+          "name_es": "Cortadoras de lodo+ → Trituradoras de lodo",
           "vs": [
             "Magnamalo",
             "Teostra",
-            "Rathalos",
-            "Scorned (luego)"
+            "Rathalos"
           ],
           "farm": [
             "Almudron",
-            "Mizutsune",
             "A4 water"
           ]
         },
         {
           "element": "thunder",
           "label": "Rayo",
-          "name": "Double Discharge / rayo MR6",
+          "name": "Despot's Blitz+ / Twin Wyvern Bolts",
+          "name_es": "Chispas del déspota+ / Rayos gemelos wyvern",
           "vs": [
             "Nargacuga",
             "Mizutsune",
-            "Diablos"
+            "Gold Rathian"
           ],
           "farm": [
             "Zinogre",
-            "Astalos",
-            "A4 thunder"
+            "Astalos"
           ]
         },
         {
           "element": "ice",
           "label": "Hielo",
-          "name": "Daora's Ventus / hielo MR6",
+          "name": "Bloom Snow Claws+ / Daora's Ventus",
+          "name_es": "Garras flor nívea+ → Ventus Daora",
           "vs": [
             "Valstrax",
             "Furious Rajang",
-            "Seething Bazel",
-            "Espinas"
+            "Seething Bazel"
           ],
           "farm": [
-            "Kushala Daora",
             "Aurora Somnacanth",
-            "A4 ice"
+            "Kushala Daora",
+            "Valstrax mats"
           ]
         },
         {
           "element": "dragon",
           "label": "Dragón",
-          "name": "Crimson Twinwing / Silver Slicers",
+          "name": "Les Apotres / Shangri-La",
+          "name_es": "Apóstoles → Shangri-La",
           "vs": [
             "Malzeno",
             "Gaismagorm",
-            "Chameleos",
             "elders"
           ],
           "farm": [
-            "Crimson Glow Valstrax",
             "Gore Magala",
-            "A4 dragon"
+            "Chaotic Gore"
           ]
         }
       ],
@@ -576,32 +522,12 @@
         {
           "slot": "head",
           "label": "Casco",
-          "name": "Rathalos Helm X / Kaiser mix",
-          "name_es": "Yelmo Rathalos X",
-          "slots": "2-1-0",
+          "name": "Lunagaron Helm",
+          "name_es": "Casco de Lunagaron",
+          "slots": "2-2-0",
           "armor_skills": [
-            "Attack Boost 1",
-            "Critical Element path"
-          ],
-          "source": "Forja Rathalos o Teostra según slots",
-          "farm": [
-            "Rathalos",
-            "Teostra"
-          ],
-          "color": "#c43b2a",
-          "color_label": "Rojo Rathalos",
-          "rarity": 10,
-          "rango": "R10"
-        },
-        {
-          "slot": "chest",
-          "label": "Pechera",
-          "name": "Lunagaron Mail",
-          "name_es": "Malla Lunagaron",
-          "slots": "3-1-0",
-          "armor_skills": [
-            "Critical Eye",
-            "Element support"
+            "Critical Eye 2",
+            "Wirebug Whisperer 1"
           ],
           "source": "Forja Lunagaron",
           "farm": [
@@ -610,75 +536,97 @@
           ],
           "color": "#4d82a8",
           "color_label": "Azul hielo Lunagaron",
-          "rarity": 10,
-          "rango": "R10"
+          "rarity": 9,
+          "rango": "R9"
+        },
+        {
+          "slot": "chest",
+          "label": "Pechera",
+          "name": "Aelucanth Thorax X / Rhopessa Thorax X",
+          "name_es": "Tórax Aelucanth X / Rhopessa X",
+          "slots": "1-1-0",
+          "armor_skills": [
+            "Critical Element 1",
+            "Critical Eye 3",
+            "Dragon Attack 1"
+          ],
+          "source": "Forja insecto MR (Aelucanth/Rhopessa X)",
+          "farm": [
+            "Butterfly gathering / quest mats"
+          ],
+          "color": "#3d6b3a",
+          "color_label": "Verde insecto",
+          "rarity": 8,
+          "rango": "R8"
         },
         {
           "slot": "arms",
           "label": "Brazos",
-          "name": "Kaiser Vambraces",
-          "name_es": "Brazales Kaiser",
-          "slots": "2-2-0",
+          "name": "Utsushi True Braces (H) / Channeler Hope",
+          "name_es": "Brazales vero Utsu (O) / Channeler",
+          "slots": "2-0-0",
           "armor_skills": [
-            "Critical Eye 3",
-            "Critical Boost 1"
+            "Attack Boost 2",
+            "Evade Window 1",
+            "Wirebug Whisperer 1"
           ],
-          "source": "Forja Teostra",
+          "source": "Forja Utsushi vero (Oculto)",
           "farm": [
-            "Teostra"
+            "Bone MR / Utsushi craft"
           ],
-          "color": "#d4891f",
-          "color_label": "Naranja dorado Kaiser",
-          "rarity": 10,
-          "rango": "R10"
+          "color": "#c45c2a",
+          "color_label": "Naranja Utsushi",
+          "rarity": 8,
+          "rango": "R8"
         },
         {
           "slot": "waist",
           "label": "Cintura",
-          "name": "Basarios Coil X / Element coil",
-          "name_es": "Faja Basarios / elemental",
-          "slots": "3-0-0",
+          "name": "Rathalos Coil X",
+          "name_es": "Faja de Rathalos X",
+          "slots": "2-0-0",
           "armor_skills": [
-            "Defense",
-            "slots para Element Attack"
+            "Attack Boost 2",
+            "Windproof 3",
+            "Critical Boost 1"
           ],
-          "source": "Pieza con buen slot 3 para Hard Element",
+          "source": "Forja Rathalos MR",
           "farm": [
-            "Basarios",
-            "Anomaly"
+            "Rathalos",
+            "Apex / A4 Rathalos"
           ],
-          "color": "#7a7164",
-          "color_label": "Gris piedra Basarios",
-          "rarity": 9,
-          "rango": "R9"
+          "color": "#c43b2a",
+          "color_label": "Rojo Rathalos",
+          "rarity": 8,
+          "rango": "R8"
         },
         {
           "slot": "legs",
           "label": "Piernas",
           "name": "Ingot Greaves X",
           "name_es": "Grebas Lingote X",
-          "slots": "3-1-0",
+          "slots": "1-1-0",
           "armor_skills": [
             "Attack Boost 2",
-            "Critical Eye 1"
+            "Critical Eye 2"
           ],
-          "source": "Forja Lingote",
+          "source": "Forja Lingote (minerales MR)",
           "farm": [
-            "Minerales MR",
-            "A4 ore"
+            "Mining MR",
+            "Afflicted ore"
           ],
           "color": "#8fa0b0",
           "color_label": "Gris metálico Lingote",
-          "rarity": 9,
-          "rango": "R9"
+          "rarity": 8,
+          "rango": "R8"
         }
       ],
       "charm": {
         "slot": "charm",
         "label": "Talismán",
-        "name": "Element / WEX talisman",
-        "name_es": "Talismán Elemento o WEX",
-        "ideal": "Element Attack 2–3 · WEX 2 · Constitution · slot 2",
+        "name": "WEX 2 + Crit Element / Element",
+        "name_es": "Talismán WEX 2 + Elemento crítico / Elemento",
+        "ideal": "Weakness Exploit 2 · Crit Element 2 · slots elemento",
         "source": "Melding Pot",
         "farm": [
           "Melding",
@@ -692,12 +640,12 @@
       "jewels": [
         {
           "id": "elem",
-          "name": "Hard Element Jewel 2 / Element 2",
-          "name_es": "Joya Elemento Duro 2",
+          "name": "Element Jewel 1 / Hard Element 2",
+          "name_es": "Joya Elemento (cambiar por hunt)",
           "skill": "Element Attack",
           "qty": 4,
           "priority": 1,
-          "source": "Crítico en DB",
+          "source": "Crítico DB",
           "farm": [
             "A4",
             "Melding"
@@ -705,15 +653,14 @@
         },
         {
           "id": "crit-elem",
-          "name": "Critical Element Jewel",
-          "name_es": "Joya Elemento Crítico",
+          "name": "Critical Element Jewel 2",
+          "name_es": "Joya Elemento Crítico 2",
           "skill": "Critical Element",
           "qty": 2,
           "priority": 1,
-          "source": "Sunbreak decorations",
+          "source": "Sunbreak",
           "farm": [
-            "A4",
-            "Melding"
+            "A4"
           ]
         },
         {
@@ -721,36 +668,11 @@
           "name": "Tenderizer Jewel 2",
           "name_es": "Joya Ablandadora 2",
           "skill": "Weakness Exploit",
-          "qty": 2,
+          "qty": 1,
           "priority": 1,
-          "source": "Decoraciones MR",
+          "source": "MR",
           "farm": [
             "A4"
-          ]
-        },
-        {
-          "id": "expert",
-          "name": "Expert Jewel 2",
-          "name_es": "Joya Experto 2",
-          "skill": "Critical Eye",
-          "qty": 2,
-          "priority": 1,
-          "source": "Decoraciones MR",
-          "farm": [
-            "A4"
-          ]
-        },
-        {
-          "id": "physique",
-          "name": "Physique Jewel 2",
-          "name_es": "Joya Físico 2",
-          "skill": "Constitution",
-          "qty": 2,
-          "priority": 1,
-          "source": "Stamina Demon Mode",
-          "farm": [
-            "A4",
-            "Melding"
           ]
         },
         {
@@ -759,32 +681,20 @@
           "name_es": "Joya Crítica 2",
           "skill": "Critical Boost",
           "qty": 2,
-          "priority": 2,
-          "source": "Decoraciones MR",
+          "priority": 1,
+          "source": "MR",
           "farm": [
             "A4"
           ]
         },
         {
-          "id": "chain",
-          "name": "Chain Jewel 2",
-          "name_es": "Joya Cadena 2",
-          "skill": "Burst",
+          "id": "attack",
+          "name": "Attack Jewel 2",
+          "name_es": "Joya de Ataque 2",
+          "skill": "Attack Boost",
           "qty": 1,
           "priority": 2,
-          "source": "Sunbreak",
-          "farm": [
-            "A4"
-          ]
-        },
-        {
-          "id": "sharp",
-          "name": "Razor Sharp / Grinder",
-          "name_es": "Filo / Afilado",
-          "skill": "Razor Sharp / Speed Sharpening",
-          "qty": 1,
-          "priority": 2,
-          "source": "Comfort",
+          "source": "MR",
           "farm": [
             "A4"
           ]
@@ -818,19 +728,13 @@
         {
           "piece": "weapon",
           "slot_levels": [
-            2,
-            1
+            2
           ],
           "fill": [
             {
-              "jewel": "Joya Elemento / Crit Element",
-              "skill": "Critical Element",
+              "jewel": "Joya de Ataque 2",
+              "skill": "Attack Boost",
               "slot": 2
-            },
-            {
-              "jewel": "Joya Físico 2",
-              "skill": "Constitution",
-              "slot": 1
             }
           ]
         },
@@ -838,36 +742,36 @@
           "piece": "head",
           "slot_levels": [
             2,
-            1
+            2
           ],
           "fill": [
             {
-              "jewel": "Joya Elemento Duro 2",
-              "skill": "Element Attack",
+              "jewel": "Joya Crítica 2",
+              "skill": "Critical Boost",
               "slot": 2
             },
             {
-              "jewel": "Joya Físico 2",
-              "skill": "Constitution",
-              "slot": 1
+              "jewel": "Joya Crítica 2",
+              "skill": "Critical Boost",
+              "slot": 2
             }
           ]
         },
         {
           "piece": "chest",
           "slot_levels": [
-            3,
+            1,
             1
           ],
           "fill": [
             {
-              "jewel": "Joya Ablandadora 2",
-              "skill": "Weakness Exploit",
-              "slot": 3
+              "jewel": "Joya Elemento 1 (matchup)",
+              "skill": "Element Attack",
+              "slot": 1
             },
             {
-              "jewel": "Joya Antichoque 1",
-              "skill": "Shockproof",
+              "jewel": "Joya Elemento 1 (matchup)",
+              "skill": "Element Attack",
               "slot": 1
             }
           ]
@@ -875,18 +779,12 @@
         {
           "piece": "arms",
           "slot_levels": [
-            2,
             2
           ],
           "fill": [
             {
-              "jewel": "Joya Elemento Crítico",
-              "skill": "Critical Element",
-              "slot": 2
-            },
-            {
-              "jewel": "Joya Experto 2",
-              "skill": "Critical Eye",
+              "jewel": "Joya Ablandadora 2",
+              "skill": "Weakness Exploit",
               "slot": 2
             }
           ]
@@ -894,31 +792,31 @@
         {
           "piece": "waist",
           "slot_levels": [
-            3
+            2
           ],
           "fill": [
             {
-              "jewel": "Joya Elemento Duro 2",
-              "skill": "Element Attack",
-              "slot": 3
+              "jewel": "Joya Elemento Crítico 2",
+              "skill": "Critical Element",
+              "slot": 2
             }
           ]
         },
         {
           "piece": "legs",
           "slot_levels": [
-            3,
+            1,
             1
           ],
           "fill": [
             {
-              "jewel": "Joya Cadena / Crítica 2",
-              "skill": "Burst / Critical Boost",
-              "slot": 3
+              "jewel": "Joya Elemento 1",
+              "skill": "Element Attack",
+              "slot": 1
             },
             {
-              "jewel": "Joya Refuerzo 1",
-              "skill": "Flinch Free",
+              "jewel": "Joya Antichoque / Refuerzo 1",
+              "skill": "Shockproof / Flinch Free",
               "slot": 1
             }
           ]
@@ -930,14 +828,14 @@
         }
       ],
       "final_skills": [
-        "Element Attack 5",
-        "Critical Element 2–3",
+        "Critical Eye 7",
+        "Critical Element 3",
+        "Critical Boost 3",
         "Weakness Exploit 3",
-        "Critical Eye 5–7",
-        "Constitution 3+",
-        "Critical Boost 2–3",
-        "Burst 1–2",
-        "Razor Sharp / Speed Sharpening",
+        "Element Attack 5",
+        "Attack Boost 6",
+        "Wirebug Whisperer 2",
+        "Windproof 3",
         "Shockproof 1",
         "Flinch Free 1"
       ],
@@ -948,11 +846,11 @@
         "Feral Demon Mode"
       ],
       "swap_by_element": {
-        "ice": "PRIORIDAD MR70: Daora/hielo para Urgent Valstrax y Furious Rajang",
-        "water": "Mud/agua vs Magnamalo y Teostra",
-        "thunder": "Discharge/rayo vs Narga y Mizutsune",
-        "dragon": "Crimson/dragón vs Malzeno y elders",
-        "fire": "Magma/fuego vs Lunagaron y Barioth"
+        "ice": "PRIORIDAD Valstrax: Ventus Daora / Garras flor nívea+",
+        "water": "Trituradoras de lodo vs Magnamalo / Teostra",
+        "thunder": "Chispas déspota+ / Rayos gemelos vs Narga / Mizu",
+        "dragon": "Apóstoles / Shangri-La vs Malzeno / elders",
+        "fire": "Trituradoras de magma vs Lunagaron / Barioth"
       }
     }
   ]

@@ -855,14 +855,14 @@ function renderHuntBuilds(rec) {
       <div class="brief-builds-grid">
         <div class="build-rec sns">
           <h5>Cazador 1 · SnS</h5>
-          <strong>${rec.sns?.name || "SnS MR70"}</strong>
+          <strong>${rec.sns?.name || "SnS MR73"}</strong>
           <p>${rec.sns?.weapon?.name_es || rec.sns?.weapon?.name || ""}</p>
           <p class="muted">${rec.snsSwap || "Raw/poison del set actual sirve para casi todo."}</p>
           <button type="button" class="chip" data-open-loadout="${rec.sns?.id || ""}">Abrir set SnS</button>
         </div>
         <div class="build-rec db">
           <h5>Cazador 2 · DB</h5>
-          <strong>${rec.db?.name || "DB MR70"}</strong>
+          <strong>${rec.db?.name || "DB MR73"}</strong>
           <p class="el ${elClass(rec.primary)}">Llevar: ${elemLabel}</p>
           <p>${rec.dbWeapon?.name || rec.dbSwap || "Arma del mejor elemento del briefing"}</p>
           <p class="muted">${rec.dbWeapon?.vs ? `Fuerte vs: ${rec.dbWeapon.vs.join(", ")}` : ""}</p>
@@ -1039,6 +1039,18 @@ function renderEquipPiece(L, p) {
             : ""
         }
         ${renderJewelSlots(p, plan)}
+        ${
+          p.how_to_find
+            ? `<p class="equip-howto"><strong>Cómo encontrarla:</strong> ${p.how_to_find}</p>`
+            : ""
+        }
+        ${
+          (p.alts || []).length
+            ? `<ul class="equip-alts">${p.alts
+                .map((a) => `<li><strong>${a.name_es || a.name}</strong> — ${a.when || ""}</li>`)
+                .join("")}</ul>`
+            : ""
+        }
         <p class="equip-farm">${p.source || ""}${(p.farm || []).length ? ` · ${(p.farm || []).slice(0, 2).join(", ")}` : ""}</p>
       </div>
     </article>`;
@@ -1114,7 +1126,7 @@ function renderSetView() {
 
   const loadouts = state.loadouts.loadouts || [];
   if (!loadouts.length) {
-    toolbar.innerHTML = `<p class="muted">No hay loadouts MR70 cargados.</p>`;
+    toolbar.innerHTML = `<p class="muted">No hay loadouts MR73 cargados.</p>`;
     map.innerHTML = "";
     details.innerHTML = "";
     return;
@@ -1140,8 +1152,8 @@ function renderSetView() {
 
   details.innerHTML = `
     <div class="panel set-duo-note">
-      <h3>Dúo MR70</h3>
-      <p>SnS raw/poison estable. DB cambia solo el arma según briefing. Shockproof + Flinch Free en los dos. Color y rango de cada parte son para encontrarlas rápido en la forja.</p>
+      <h3>Dúo MR73</h3>
+      <p>SnS: Flor nocturna+ ahora; Asterismo de Phecda solo tras Nargacuga Lunar. DB cambia solo el arma según briefing. Shockproof + Flinch Free en los dos. Color y rango de cada parte son para encontrarlas rápido en la forja.</p>
     </div>`;
 }
 
