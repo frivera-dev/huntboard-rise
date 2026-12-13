@@ -904,6 +904,49 @@ function wireHuntBuildButtons() {
   });
 }
 
+
+const SKILL_ES = {
+  "Attack Boost": "Ataque",
+  "Weakness Exploit": "Punto débil",
+  "Critical Boost": "Pot. crítico",
+  "Critical Eye": "Ojo crítico",
+  "Critical Element": "Elem. crítico",
+  "Protective Polish": "Barniz protector",
+  "Speed Sharpening": "Afilado rápido",
+  "Wirebug Whisperer": "Domacordópteros",
+  "Flinch Free": "Antiderribo",
+  "Shockproof": "Antichoque",
+  "Offensive Guard": "Bloqueo agresivo",
+  "Guard": "Guardia",
+  "Handicraft": "Artesanía",
+  "Burst": "Ráfaga",
+  "Constitution": "Constitución",
+  "Element Attack": "Ataque elem.",
+  "Windproof": "Antiviento",
+  "Defense Boost": "Defensa",
+  "Latent Power": "Poder latente",
+  "Blight Resistance": "Res. plaga",
+  "Evade Window": "Intervalo evasivo",
+  "Agitator": "Instigador",
+  "Embolden": "Envalentonar",
+  "Foray": "Incursión",
+  "Resentment": "Resentimiento",
+  "Dereliction": "Abandono",
+  "Stun Resistance": "Antiaturdimiento",
+  "Grinder (S)": "Afilado (P)",
+  "Master's Touch": "Toque maestro",
+};
+
+function skillChip(s) {
+  const raw = String(s);
+  const m = raw.match(/^(.*?)(?:\s+(\d+(?:\s*[–-]\s*\d+)?(?:\+)?|\([^)]+\)))?$/);
+  const name = (m?.[1] || raw).trim();
+  const lvl = (m?.[2] || "").trim();
+  const es = SKILL_ES[name] || name;
+  return `<span class="skill-chip" title="${raw}"><em>${es}</em>${lvl ? `<b>${lvl}</b>` : ""}</span>`;
+}
+
+
 const SLOT_LABELS = {
   weapon: "Arma",
   head: "Cabeza",
@@ -1060,61 +1103,54 @@ function renderLoadoutColumn(L) {
   if (!L) return "";
   const parts = [L.weapon, ...(L.pieces || []), L.charm].filter(Boolean);
   const accent = L.weapon_type === "db" ? "db" : "sns";
+  const skills = L.final_skills || [];
+  const switches = L.switch_skills || [];
 
   return `
     <article class="equip-board panel ${accent}">
       <header class="equip-board-head">
-        <div>
-          <p class="equip-kicker">Cambiar equipo · ${L.weapon_label}</p>
+        <div class="equip-board-title">
+          <p class="equip-kicker">Cambiar equipo · ${L.weapon_label} · ${L.tier}</p>
           <h3>${L.name}</h3>
-          <p class="muted">${L.tier} · ${L.playstyle}</p>
+          <p class="muted tight">${L.playstyle}</p>
         </div>
-        <p class="loadout-why">${L.why}</p>
+        <div class="equip-skill-strip" aria-label="Habilidades del set">
+          <span class="strip-label">Skills</span>
+          <div class="skill-chip-row">${skills.map(skillChip).join("")}</div>
+        </div>
+        ${
+          switches.length
+            ? `<div class="equip-switch-strip">
+                <span class="strip-label">Switch</span>
+                <div class="switch-chip-row">${switches.map((s) => `<span class="switch-chip">${s}</span>`).join("")}</div>
+              </div>`
+            : ""
+        }
       </header>
 
-      <div class="equip-layout">
-        <div class="equip-list">
-          <div class="equip-list-head">
-            <span>Parte</span>
-            <span>Equipo · color/rango para forja · joyas por slot</span>
-          </div>
-          ${parts.map((p) => renderEquipPiece(L, p)).join("")}
-        </div>
-
-        <aside class="equip-stats">
-          <div class="equip-stats-block">
-            <h4>Habilidades activas</h4>
-            <div class="meta-row">${(L.final_skills || []).map((s) => `<span class="badge">${s}</span>`).join("")}</div>
-          </div>
-          <div class="equip-stats-block">
-            <h4>Switch skills</h4>
-            <ul class="equip-switch">${(L.switch_skills || []).map((s) => `<li>${s}</li>`).join("")}</ul>
-          </div>
-          ${
-            L.weapons_by_element
-              ? `<div class="equip-stats-block">
-                  <h4>Armas DB (solo cambia el arma)</h4>
-                  <div class="elem-mini-grid">
-                    ${L.weapons_by_element
-                      .map(
-                        (w) => `
-                      <div class="elem-mini-card">
-                        <span class="el ${elClass(w.element)}">${w.label}</span>
-                        <strong>${w.name}</strong>
-                        <span class="muted">vs ${(w.vs || []).slice(0, 2).join(", ")}</span>
-                      </div>`
-                      )
-                      .join("")}
-                  </div>
-                </div>`
-              : ""
-          }
-          <div class="equip-stats-block tip">
-            <h4>Cómo encontrar la pieza</h4>
-            <p>En la forja buscá por <strong>rango</strong> (R9/R10) y el <strong>color del ícono</strong> de cada parte. El nombre ES está arriba.</p>
-          </div>
-        </aside>
+      <div class="equip-list">
+        ${parts.map((p) => renderEquipPiece(L, p)).join("")}
       </div>
+
+      ${
+        L.weapons_by_element
+          ? `<div class="elem-swap-bar">
+              <span class="strip-label">Arma por elemento</span>
+              <div class="elem-swap-rows">
+                ${L.weapons_by_element
+                  .map(
+                    (w) => `
+                  <div class="elem-swap-row">
+                    <span class="el ${elClass(w.element)}">${w.label}</span>
+                    <strong>${w.name_es || w.name}</strong>
+                    <em>vs ${(w.vs || []).slice(0, 2).join(", ")}</em>
+                  </div>`
+                  )
+                  .join("")}
+              </div>
+            </div>`
+          : ""
+      }
     </article>`;
 }
 
@@ -1151,10 +1187,7 @@ function renderSetView() {
     </div>`;
 
   details.innerHTML = `
-    <div class="panel set-duo-note">
-      <h3>Dúo MR73</h3>
-      <p>SnS: Flor nocturna+ ahora; Asterismo de Phecda solo tras Nargacuga Lunar. DB cambia solo el arma según briefing. Shockproof + Flinch Free en los dos. Color y rango de cada parte son para encontrarlas rápido en la forja.</p>
-    </div>`;
+    <p class="set-duo-line muted">SnS: Flor nocturna+ (Phecda = Nargacuga Lunar). DB: misma armadura, cambia el arma. Antichoque + Antiderribo en los dos.</p>`;
 }
 
 function renderDangosView() {
