@@ -303,46 +303,123 @@
       ],
       "jewel_plan": [
         {
-          "piece": "head",
+          "piece": "weapon",
+          "slot_levels": [
+            2,
+            1
+          ],
           "fill": [
-            "Tenderizer 2",
-            "Attack 2"
+            {
+              "jewel": "Joya Artesanía 3",
+              "skill": "Handicraft",
+              "slot": 2
+            },
+            {
+              "jewel": "Joya de Ataque 2",
+              "skill": "Attack Boost",
+              "slot": 1
+            }
+          ]
+        },
+        {
+          "piece": "head",
+          "slot_levels": [
+            3,
+            1
+          ],
+          "fill": [
+            {
+              "jewel": "Joya Ablandadora 2",
+              "skill": "Weakness Exploit",
+              "slot": 3
+            },
+            {
+              "jewel": "Joya de Ataque 2",
+              "skill": "Attack Boost",
+              "slot": 1
+            }
           ]
         },
         {
           "piece": "chest",
+          "slot_levels": [
+            2,
+            1
+          ],
           "fill": [
-            "Critical 2",
-            "Shockproof 1"
+            {
+              "jewel": "Joya Crítica 2",
+              "skill": "Critical Boost",
+              "slot": 2
+            },
+            {
+              "jewel": "Joya Antichoque 1",
+              "skill": "Shockproof",
+              "slot": 1
+            }
           ]
         },
         {
           "piece": "arms",
+          "slot_levels": [
+            2,
+            2
+          ],
           "fill": [
-            "Ironwall 2",
-            "Guardian/OG 2"
+            {
+              "jewel": "Joya Muralla 2",
+              "skill": "Guard",
+              "slot": 2
+            },
+            {
+              "jewel": "Joya Guardia Ofensiva 2",
+              "skill": "Offensive Guard",
+              "slot": 2
+            }
           ]
         },
         {
           "piece": "waist",
+          "slot_levels": [
+            3,
+            1
+          ],
           "fill": [
-            "Attack 2",
-            "Brace 1"
+            {
+              "jewel": "Joya de Ataque 2",
+              "skill": "Attack Boost",
+              "slot": 3
+            },
+            {
+              "jewel": "Joya Refuerzo 1",
+              "skill": "Flinch Free",
+              "slot": 1
+            }
           ]
         },
         {
           "piece": "legs",
+          "slot_levels": [
+            3,
+            1
+          ],
           "fill": [
-            "Attack 2 / Chain 2",
-            "Critical 2"
+            {
+              "jewel": "Joya Cadena 2",
+              "skill": "Burst",
+              "slot": 3
+            },
+            {
+              "jewel": "Joya Crítica 2",
+              "skill": "Critical Boost",
+              "slot": 1
+            }
           ]
         },
         {
-          "piece": "weapon",
-          "fill": [
-            "Handicraft 3 o Protective Polish",
-            "Attack 2"
-          ]
+          "piece": "charm",
+          "slot_levels": [],
+          "fill": []
         }
       ],
       "final_skills": [
@@ -739,46 +816,117 @@
       ],
       "jewel_plan": [
         {
-          "piece": "head",
+          "piece": "weapon",
+          "slot_levels": [
+            2,
+            1
+          ],
           "fill": [
-            "Hard Element 2",
-            "Physique 2"
+            {
+              "jewel": "Joya Elemento / Crit Element",
+              "skill": "Critical Element",
+              "slot": 2
+            },
+            {
+              "jewel": "Joya Físico 2",
+              "skill": "Constitution",
+              "slot": 1
+            }
+          ]
+        },
+        {
+          "piece": "head",
+          "slot_levels": [
+            2,
+            1
+          ],
+          "fill": [
+            {
+              "jewel": "Joya Elemento Duro 2",
+              "skill": "Element Attack",
+              "slot": 2
+            },
+            {
+              "jewel": "Joya Físico 2",
+              "skill": "Constitution",
+              "slot": 1
+            }
           ]
         },
         {
           "piece": "chest",
+          "slot_levels": [
+            3,
+            1
+          ],
           "fill": [
-            "Tenderizer 2",
-            "Shockproof 1"
+            {
+              "jewel": "Joya Ablandadora 2",
+              "skill": "Weakness Exploit",
+              "slot": 3
+            },
+            {
+              "jewel": "Joya Antichoque 1",
+              "skill": "Shockproof",
+              "slot": 1
+            }
           ]
         },
         {
           "piece": "arms",
+          "slot_levels": [
+            2,
+            2
+          ],
           "fill": [
-            "Critical Element",
-            "Expert 2"
+            {
+              "jewel": "Joya Elemento Crítico",
+              "skill": "Critical Element",
+              "slot": 2
+            },
+            {
+              "jewel": "Joya Experto 2",
+              "skill": "Critical Eye",
+              "slot": 2
+            }
           ]
         },
         {
           "piece": "waist",
+          "slot_levels": [
+            3
+          ],
           "fill": [
-            "Hard Element 2",
-            "Hard Element 2"
+            {
+              "jewel": "Joya Elemento Duro 2",
+              "skill": "Element Attack",
+              "slot": 3
+            }
           ]
         },
         {
           "piece": "legs",
+          "slot_levels": [
+            3,
+            1
+          ],
           "fill": [
-            "Chain / Critical",
-            "Brace 1"
+            {
+              "jewel": "Joya Cadena / Crítica 2",
+              "skill": "Burst / Critical Boost",
+              "slot": 3
+            },
+            {
+              "jewel": "Joya Refuerzo 1",
+              "skill": "Flinch Free",
+              "slot": 1
+            }
           ]
         },
         {
-          "piece": "weapon",
-          "fill": [
-            "Element / Crit Element",
-            "Physique 2"
-          ]
+          "piece": "charm",
+          "slot_levels": [],
+          "fill": []
         }
       ],
       "final_skills": [

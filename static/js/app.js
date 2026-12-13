@@ -850,7 +850,7 @@ function renderHuntBuilds(rec) {
     <article class="brief-builds">
       <div class="brief-builds-head">
         <h4>Builds para esta misión (MR ${state.loadouts.mr || 70})</h4>
-        <button type="button" class="chip teal" id="open-set-tab">Ver mapa del set</button>
+        <button type="button" class="chip teal" id="open-set-tab">Ver equipo / joyas</button>
       </div>
       <div class="brief-builds-grid">
         <div class="build-rec sns">
@@ -904,90 +904,184 @@ function wireHuntBuildButtons() {
   });
 }
 
-function colorSwatch(piece) {
-  const color = piece?.color || "#9a8b78";
-  const label = piece?.color_label || "Color forja";
-  const rango = piece?.rango || (piece?.rarity ? `R${piece.rarity}` : "");
-  return `<span class="armor-meta" title="${rango} · ${label}" style="--armor:${color}">
-    <i class="armor-swatch" aria-hidden="true"></i>
-    <span class="armor-meta-text">
-      ${rango ? `<strong class="armor-rango">${rango}</strong>` : ""}
-      <em class="armor-color-label">${label}</em>
-    </span>
-  </span>`;
+const SLOT_LABELS = {
+  weapon: "Arma",
+  head: "Cabeza",
+  chest: "Pechera",
+  arms: "Brazos",
+  waist: "Cintura",
+  legs: "Piernas",
+  charm: "Talismán",
+};
+
+const SLOT_GLYPHS = {
+  weapon: "⚔",
+  head: "◉",
+  chest: "▣",
+  arms: "☰",
+  waist: "◇",
+  legs: "▽",
+  charm: "✦",
+};
+
+function parseSlotLevels(piece, plan) {
+  if (plan?.slot_levels?.length) return plan.slot_levels;
+  const raw = String(piece?.slots || "");
+  return [...raw.matchAll(/\d+/g)].map((m) => Number(m[0])).filter((n) => n > 0);
+}
+
+function normalizeJewelFills(plan) {
+  const fills = plan?.fill || [];
+  return fills.map((f, i) => {
+    if (typeof f === "string") {
+      const m = f.match(/(\d+)\s*$/);
+      return { jewel: f, skill: "", slot: m ? Number(m[1]) : plan?.slot_levels?.[i] || 1 };
+    }
+    return {
+      jewel: f.jewel || f.name || "Joya",
+      skill: f.skill || "",
+      slot: f.slot || plan?.slot_levels?.[i] || 1,
+    };
+  });
+}
+
+function renderDecoDiamonds(levels) {
+  if (!levels.length) return `<span class="deco-empty">Sin slots</span>`;
+  return levels
+    .map(
+      (lv) =>
+        `<span class="deco-diamond lv-${lv}" title="Slot nivel ${lv}" aria-label="Slot ${lv}">
+          <span class="deco-diamond-inner">${lv}</span>
+        </span>`
+    )
+    .join("");
+}
+
+function renderJewelSlots(piece, plan) {
+  const levels = parseSlotLevels(piece, plan);
+  const fills = normalizeJewelFills(plan);
+  if (!levels.length && piece?.slot === "charm") {
+    return `<div class="jewel-slots charm-ideal">
+      <p class="jewel-slot-row"><span class="jewel-slot-tag">Ideal</span><strong>${piece.ideal || "Talismán WEX / Attack"}</strong></p>
+    </div>`;
+  }
+  if (!levels.length) return "";
+
+  return `<div class="jewel-slots" aria-label="Joyas de esta parte">
+    ${levels
+      .map((lv, i) => {
+        const gem = fills[i];
+        return `<div class="jewel-slot-row">
+          <span class="deco-diamond lv-${lv}" title="Slot ${lv}"><span class="deco-diamond-inner">${lv}</span></span>
+          ${
+            gem
+              ? `<div class="jewel-slot-info">
+                  <strong>${gem.jewel}</strong>
+                  ${gem.skill ? `<span class="muted">${gem.skill}</span>` : ""}
+                </div>`
+              : `<div class="jewel-slot-info vacant"><strong>Vacío</strong><span class="muted">Slot ${lv} libre</span></div>`
+          }
+        </div>`;
+      })
+      .join("")}
+    ${
+      fills.length > levels.length
+        ? fills
+            .slice(levels.length)
+            .map(
+              (gem) => `<div class="jewel-slot-row overflow">
+                <span class="jewel-slot-tag">Alt</span>
+                <div class="jewel-slot-info"><strong>${gem.jewel}</strong>${gem.skill ? `<span class="muted">${gem.skill}</span>` : ""}</div>
+              </div>`
+            )
+            .join("")
+        : ""
+    }
+  </div>`;
+}
+
+function renderEquipPiece(L, p) {
+  const plan = (L.jewel_plan || []).find((j) => j.piece === p.slot);
+  const levels = parseSlotLevels(p, plan);
+  const rango = p.rango || (p.rarity ? `R${p.rarity}` : "—");
+  const color = p.color || "#9a8b78";
+  const colorLabel = p.color_label || "Color forja";
+  const slotName = p.label || SLOT_LABELS[p.slot] || p.slot;
+  const skills = p.armor_skills || p.skills_on_weapon || [];
+
+  return `
+    <article class="equip-row" id="${L.id}-${p.slot}" style="--armor:${color}">
+      <div class="equip-slot-icon" aria-hidden="true">
+        <span>${SLOT_GLYPHS[p.slot] || "◆"}</span>
+        <em>${slotName}</em>
+      </div>
+      <div class="equip-main">
+        <div class="equip-title-row">
+          <div>
+            <p class="equip-slot-label">${slotName}</p>
+            <h4>${p.name_es || p.name}</h4>
+          </div>
+          <div class="equip-find" title="Color y rango para ubicarla en la forja">
+            <span class="tag-rango">${rango}</span>
+            <span class="tag-color">
+              <i style="background:${color}"></i>${colorLabel}
+            </span>
+          </div>
+        </div>
+        <div class="equip-slots-line">
+          <span class="equip-slots-label">Slots</span>
+          <div class="deco-row">${renderDecoDiamonds(levels)}</div>
+          ${p.slots ? `<span class="equip-slots-code">${p.slots}</span>` : ""}
+        </div>
+        ${
+          skills.length
+            ? `<div class="equip-skills">${skills.map((s) => `<span class="badge">${s}</span>`).join("")}</div>`
+            : ""
+        }
+        ${renderJewelSlots(p, plan)}
+        <p class="equip-farm">${p.source || ""}${(p.farm || []).length ? ` · ${(p.farm || []).slice(0, 2).join(", ")}` : ""}</p>
+      </div>
+    </article>`;
 }
 
 function renderLoadoutColumn(L) {
   if (!L) return "";
   const parts = [L.weapon, ...(L.pieces || []), L.charm].filter(Boolean);
-  const jewels = [...(L.jewels || [])].sort((a, b) => a.priority - b.priority);
   const accent = L.weapon_type === "db" ? "db" : "sns";
 
   return `
-    <article class="loadout-board panel ${accent}">
-      <header class="loadout-board-head">
+    <article class="equip-board panel ${accent}">
+      <header class="equip-board-head">
         <div>
-          <p class="node-slot">${L.weapon_label} · ${L.tier}</p>
+          <p class="equip-kicker">Cambiar equipo · ${L.weapon_label}</p>
           <h3>${L.name}</h3>
-          <p class="muted">${L.playstyle}</p>
+          <p class="muted">${L.tier} · ${L.playstyle}</p>
         </div>
         <p class="loadout-why">${L.why}</p>
       </header>
 
-      <div class="loadout-split">
-        <div class="loadout-complete">
-          <h4>Build completa</h4>
-          <div class="piece-stack">
-            ${parts
-              .map((p) => {
-                const plan = (L.jewel_plan || []).find((j) => j.piece === p.slot);
-                return `
-                <article class="piece-row" id="${L.id}-${p.slot}" style="--armor:${p.color || "#9a8b78"}">
-                  ${colorSwatch(p)}
-                  <div class="piece-row-body">
-                    <div class="piece-row-top">
-                      <span class="node-slot">${p.label || (p.slot === "weapon" ? "Arma" : p.slot)}</span>
-                      <span class="piece-tags">
-                        <span class="tag-rango">${p.rango || (p.rarity ? `R${p.rarity}` : "R?")}</span>
-                        <span class="tag-color"><i style="background:${p.color || "#9a8b78"}"></i>${p.color_label || "Color"}</span>
-                        <span class="piece-slots">${p.slots || p.ideal || ""}</span>
-                      </span>
-                    </div>
-                    <strong>${p.name_es || p.name}</strong>
-                    <p class="muted">${p.source || ""}</p>
-                    <div class="meta-row compact">
-                      ${(p.armor_skills || p.skills_on_weapon || []).map((s) => `<span class="badge">${s}</span>`).join("")}
-                    </div>
-                    <p class="node-farm">Farm: ${(p.farm || []).slice(0, 3).join(" · ") || "—"}</p>
-                    ${plan ? `<p class="jewel-inline"><strong>Joyas:</strong> ${plan.fill.join(" · ")}</p>` : ""}
-                  </div>
-                </article>`;
-              })
-              .join("")}
+      <div class="equip-layout">
+        <div class="equip-list">
+          <div class="equip-list-head">
+            <span>Parte</span>
+            <span>Equipo · color/rango para forja · joyas por slot</span>
           </div>
+          ${parts.map((p) => renderEquipPiece(L, p)).join("")}
+        </div>
 
-          <div class="skills-final">
-            <h4>Skills finales</h4>
+        <aside class="equip-stats">
+          <div class="equip-stats-block">
+            <h4>Habilidades activas</h4>
             <div class="meta-row">${(L.final_skills || []).map((s) => `<span class="badge">${s}</span>`).join("")}</div>
           </div>
-
-          <div class="jewels-mini">
-            <h4>Joyas clave</h4>
-            <ul>
-              ${jewels
-                .slice(0, 8)
-                .map(
-                  (j) =>
-                    `<li><strong>${j.name_es || j.name}</strong> ×${j.qty} <span class="muted">· ${j.skill} · ${(j.farm || [])[0] || j.source}</span></li>`
-                )
-                .join("")}
-            </ul>
+          <div class="equip-stats-block">
+            <h4>Switch skills</h4>
+            <ul class="equip-switch">${(L.switch_skills || []).map((s) => `<li>${s}</li>`).join("")}</ul>
           </div>
-
           ${
             L.weapons_by_element
-              ? `<div class="elem-mini">
-                  <h4>Armas DB por elemento</h4>
+              ? `<div class="equip-stats-block">
+                  <h4>Armas DB (solo cambia el arma)</h4>
                   <div class="elem-mini-grid">
                     ${L.weapons_by_element
                       .map(
@@ -995,7 +1089,7 @@ function renderLoadoutColumn(L) {
                       <div class="elem-mini-card">
                         <span class="el ${elClass(w.element)}">${w.label}</span>
                         <strong>${w.name}</strong>
-                        <span class="muted">${(w.vs || []).slice(0, 2).join(", ")}</span>
+                        <span class="muted">vs ${(w.vs || []).slice(0, 2).join(", ")}</span>
                       </div>`
                       )
                       .join("")}
@@ -1003,33 +1097,9 @@ function renderLoadoutColumn(L) {
                 </div>`
               : ""
           }
-        </div>
-
-        <aside class="loadout-map-side">
-          <div class="side-map">
-            <div class="side-map-art">
-              <img src="${state.loadouts.map_image}" alt="Referencia visual del set ${L.weapon_label}" />
-              <div class="side-map-caption">
-                <strong>Mapa del set</strong>
-                <span>Piezas a la derecha · color = forja rápida</span>
-              </div>
-            </div>
-            <div class="side-map-nodes">
-              ${parts
-                .map(
-                  (p) => `
-                <a class="side-node" href="#${L.id}-${p.slot}" style="--armor:${p.color || "#9a8b78"}">
-                  <span class="side-node-swatch" aria-hidden="true"></span>
-                  <span class="side-node-text">
-                    <span class="node-slot">${p.label || (p.slot === "weapon" ? "Arma" : p.slot)} · ${p.rango || ""}</span>
-                    <strong>${p.name_es || p.name}</strong>
-                    <em>Color: ${p.color_label || "—"}</em>
-                    <span class="node-farm">${(p.farm || [])[0] || p.source || ""}</span>
-                  </span>
-                </a>`
-                )
-                .join("")}
-            </div>
+          <div class="equip-stats-block tip">
+            <h4>Cómo encontrar la pieza</h4>
+            <p>En la forja buscá por <strong>rango</strong> (R9/R10) y el <strong>color del ícono</strong> de cada parte. El nombre ES está arriba.</p>
           </div>
         </aside>
       </div>
@@ -1056,18 +1126,9 @@ function renderSetView() {
   toolbar.innerHTML = `
     <div class="set-toolbar-inner">
       <div>
-        <p class="brand-kicker" style="margin:0">MR ${state.loadouts.mr} · tope ${state.loadouts.cap}</p>
+        <p class="brand-kicker" style="margin:0">MR ${state.loadouts.mr} · menú de equipo</p>
         <h2>${state.loadouts.title}</h2>
-        <p class="muted">Las 2 builds a la vez · color de armadura para ubicarlas en la forja</p>
-      </div>
-      <div class="color-legend">
-        ${[...(sns?.pieces || []), ...(db?.pieces || [])]
-          .reduce((acc, p) => {
-            if (!acc.find((x) => x.color === p.color)) acc.push(p);
-            return acc;
-          }, [])
-          .map((p) => colorSwatch(p))
-          .join("")}
+        <p class="muted">Como en Rise: partes en orden · joyas por slot · color + rango para ubicarlas en la forja</p>
       </div>
     </div>`;
 
@@ -1080,7 +1141,7 @@ function renderSetView() {
   details.innerHTML = `
     <div class="panel set-duo-note">
       <h3>Dúo MR70</h3>
-      <p>SnS va raw/poison estable. DB cambia solo el arma según el briefing de la misión. Shockproof + Flinch Free en los dos.</p>
+      <p>SnS raw/poison estable. DB cambia solo el arma según briefing. Shockproof + Flinch Free en los dos. Color y rango de cada parte son para encontrarlas rápido en la forja.</p>
     </div>`;
 }
 
