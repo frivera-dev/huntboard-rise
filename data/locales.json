@@ -1,0 +1,192 @@
+[
+  {
+    "id": "shrine-ruins",
+    "name": "Ruinas del Santuario",
+    "name_en": "Shrine Ruins",
+    "biome": "bosque templado",
+    "camps": [
+      "Campamento base",
+      "Campamento alto zona 7",
+      "Campamento zona 13"
+    ],
+    "notes": "Spiribirds densos en zona 3-4. Buen mapa para farmear A4.",
+    "hazards": [
+      "Acantilados",
+      "Viento"
+    ],
+    "endemic": [
+      "Spiribird verde",
+      "Spiribird rojo",
+      "Wirebug",
+      "Poisontoad"
+    ]
+  },
+  {
+    "id": "frost-islands",
+    "name": "Islas Heladas",
+    "name_en": "Frost Islands",
+    "biome": "hielo / costa",
+    "camps": [
+      "Campamento base",
+      "Campamento zona 6",
+      "Campamento zona 11"
+    ],
+    "notes": "Lleva Antihielo. Muchos monstruos de hielo y Khezu.",
+    "hazards": [
+      "Hielo",
+      "Caídas a agua gélida"
+    ],
+    "endemic": [
+      "Snowbeetle",
+      "Brewhare",
+      "Wirebug"
+    ]
+  },
+  {
+    "id": "sandy-plains",
+    "name": "Llanuras Arenosas",
+    "name_en": "Sandy Plains",
+    "biome": "desierto",
+    "camps": [
+      "Campamento base",
+      "Campamento zona 8",
+      "Campamento nocturno"
+    ],
+    "notes": "Día/noche cambia spawns. Ideal Barroth / Diablos / Almudron.",
+    "hazards": [
+      "Calor",
+      "Arena"
+    ],
+    "endemic": [
+      "Rhenoplos",
+      "Delex",
+      "Flashfly"
+    ]
+  },
+  {
+    "id": "flooded-forest",
+    "name": "Bosque Inundado",
+    "name_en": "Flooded Forest",
+    "biome": "pantano / jungla",
+    "camps": [
+      "Campamento base",
+      "Campamento zona 6",
+      "Campamento zona 11"
+    ],
+    "notes": "Usa Ghillie Mantle para spiribirds. Mucha agua: ojo a mobility.",
+    "hazards": [
+      "Agua profunda",
+      "Lodo"
+    ],
+    "endemic": [
+      "Gajau",
+      "Spiribird",
+      "Wirebug"
+    ]
+  },
+  {
+    "id": "lava-caverns",
+    "name": "Cavernas de Lava",
+    "name_en": "Lava Caverns",
+    "biome": "volcán / cuevas",
+    "camps": [
+      "Campamento base",
+      "Campamento zona 8",
+      "Campamento zona 14"
+    ],
+    "notes": "Lleva Cool Drink. Muy usado en Anomalía y endgame.",
+    "hazards": [
+      "Lava",
+      "Calor extremo"
+    ],
+    "endemic": [
+      "Uroktor",
+      "Firebeetle",
+      "Wirebug"
+    ]
+  },
+  {
+    "id": "citadel",
+    "name": "Ciudadela",
+    "name_en": "Citadel",
+    "biome": "fortaleza / bosque nevado",
+    "camps": [
+      "Campamento base",
+      "Campamento zona 7",
+      "Campamento zona 13"
+    ],
+    "notes": "Mapa Sunbreak clave: Lunagaron, Garangolm, Malzeno route.",
+    "hazards": [
+      "Nieve",
+      "Murallas"
+    ],
+    "endemic": [
+      "Spiribird",
+      "Wirebug",
+      "Snowbeetle"
+    ]
+  },
+  {
+    "id": "jungle",
+    "name": "Jungla",
+    "name_en": "Jungle",
+    "biome": "selva tropical",
+    "camps": [
+      "Campamento base",
+      "Campamento zona 6",
+      "Campamento zona 10"
+    ],
+    "notes": "Espinas, Seregios, Nargacuga. Visibilidad baja: Flash Bomb útil.",
+    "hazards": [
+      "Vegetación densa",
+      "Lluvia"
+    ],
+    "endemic": [
+      "Vespoid",
+      "Hornetaur",
+      "Wirebug"
+    ]
+  },
+  {
+    "id": "coral-palace",
+    "name": "Palacio de Coral",
+    "name_en": "Coral Palace",
+    "biome": "arena especial",
+    "camps": [
+      "Entrada de misión"
+    ],
+    "notes": "Arena de Narwa / Allmother. Prep completa antes de entrar.",
+    "hazards": [
+      "Rayo",
+      "Plataformas"
+    ],
+    "endemic": []
+  },
+  {
+    "id": "fortress",
+    "name": "Fortaleza Elgada",
+    "name_en": "Elgado Outpost / Fortress",
+    "biome": "fortaleza",
+    "camps": [
+      "Base Elgado"
+    ],
+    "notes": "Hub Sunbreak: Anomalía, followers, melder, Qurious Crafting.",
+    "hazards": [],
+    "endemic": []
+  },
+  {
+    "id": "inferno",
+    "name": "Yermo Infernal",
+    "name_en": "Yawning Abyss / Infernal Regions",
+    "biome": "abismo",
+    "camps": [
+      "Entrada de misión"
+    ],
+    "notes": "Gaismagorm y combates de historia finales.",
+    "hazards": [
+      "Qurio",
+      "Caídas"
+    ],
+    "endemic": []
+  }
+]

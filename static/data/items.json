@@ -1,0 +1,541 @@
+{
+  "consumables": [
+    {
+      "id": "mega-potion",
+      "name": "Mega Potion",
+      "cat": "cura",
+      "tip": "Cura base. Trae stack completo."
+    },
+    {
+      "id": "max-potion",
+      "name": "Max Potion",
+      "cat": "cura",
+      "tip": "Full HP + raise. Craft con Mega Nut + Dragon Toadstool."
+    },
+    {
+      "id": "ancient",
+      "name": "Ancient Potion",
+      "cat": "cura",
+      "tip": "Full HP/stamina max. Nunca salgas sin 1-2."
+    },
+    {
+      "id": "dust",
+      "name": "Dust of Life",
+      "cat": "cura dúo",
+      "tip": "Cura en área: clutch en dúo."
+    },
+    {
+      "id": "lifepowder",
+      "name": "Life Powder",
+      "cat": "cura dúo",
+      "tip": "Más barata que Dust; útil spam."
+    },
+    {
+      "id": "demondrug",
+      "name": "Demondrug / Mega Demondrug",
+      "cat": "buff",
+      "tip": "Attack hasta cart o muerte."
+    },
+    {
+      "id": "armorskin",
+      "name": "Armorskin / Mega Armorskin",
+      "cat": "buff",
+      "tip": "Defensa hasta cart."
+    },
+    {
+      "id": "dash",
+      "name": "Dash Juice",
+      "cat": "stamina",
+      "tip": "Obligatoria para DB Demon Mode."
+    },
+    {
+      "id": "immunizer",
+      "name": "Immunizer",
+      "cat": "regen",
+      "tip": "Sube recovery natural."
+    },
+    {
+      "id": "might-seed",
+      "name": "Might Seed / Pill",
+      "cat": "buff corto",
+      "tip": "Attack temporal pre-engage."
+    },
+    {
+      "id": "adamant",
+      "name": "Adamant Seed / Pill",
+      "cat": "buff corto",
+      "tip": "Defensa temporal."
+    },
+    {
+      "id": "nullberry",
+      "name": "Nulberry",
+      "cat": "blight",
+      "tip": "Limpia blights elementales."
+    },
+    {
+      "id": "herbal",
+      "name": "Herbal Medicine",
+      "cat": "veneno",
+      "tip": "Vs Espinas / Pukei / Lucent."
+    },
+    {
+      "id": "energy",
+      "name": "Energy Drink",
+      "cat": "sueño",
+      "tip": "Vs Somnacanth."
+    }
+  ],
+  "tools": [
+    {
+      "id": "shock",
+      "name": "Shock Trap",
+      "tip": "Captura / openings. Menos efectivo en Rajang enfurecido."
+    },
+    {
+      "id": "pitfall",
+      "name": "Pitfall Trap",
+      "tip": "Captura y combos largos."
+    },
+    {
+      "id": "tranq",
+      "name": "Tranq Bomb",
+      "tip": "x2 tras trampa para captura."
+    },
+    {
+      "id": "flash",
+      "name": "Flash Bomb",
+      "tip": "Derriba voladores. Algunos se adaptan."
+    },
+    {
+      "id": "sonic",
+      "name": "Sonic Bomb",
+      "tip": "Diablos bajo tierra, etc."
+    },
+    {
+      "id": "dung",
+      "name": "Dung Bomb / Pod",
+      "tip": "Separa invasores."
+    },
+    {
+      "id": "barrel",
+      "name": "Large Barrel Bomb",
+      "tip": "Sleep bomb / knockdown."
+    },
+    {
+      "id": "wyvern",
+      "name": "Wyvernblast / pods",
+      "tip": "Según build; pods de aturdimiento ayudan a SnS."
+    }
+  ],
+  "camp_route": [
+    "Spiribirds: verde (HP) > rojo (atk) > naranja (def) > amarillo (stamina)",
+    "Wirebugs extras en mapa antes del engage",
+    "Great Wirebug shortcuts memorizados por locale",
+    "En dúo: split spiribirds 30s y reunir en icono del monstruo"
+  ],
+  "dangos": {
+    "note": "Nombres oficiales ES (comida + habilidad) vía Kiranico. Iconos locales.",
+    "slots": 3,
+    "catalog": [
+      {
+        "id": "asegurado",
+        "name": "Dango Insurance",
+        "name_es": "De fresa",
+        "skill_es": "Dango asegurado",
+        "effect": "Evita que tu grupo sea penalizado la primera vez que se desmaye alguien.",
+        "tags": [
+          "safety",
+          "duo",
+          "hard",
+          "elder",
+          "sns",
+          "db"
+        ],
+        "priority": 10,
+        "icon": "/img/dangos/asegurado.png"
+      },
+      {
+        "id": "valor",
+        "name": "Dango Moxie",
+        "name_es": "Malicioso",
+        "skill_es": "Dango valor",
+        "effect": "Evita perder el conocimiento una vez cuando el daño recibido exceda tu salud restante.",
+        "tags": [
+          "safety",
+          "hard",
+          "elder",
+          "apex",
+          "sns"
+        ],
+        "priority": 9,
+        "icon": "/img/dangos/valor.png"
+      },
+      {
+        "id": "defensor-a",
+        "name": "Dango Defender (Hi)",
+        "name_es": "De castaña y huevo",
+        "skill_es": "Dango defensor (A)",
+        "effect": "Alta posibilidad de reducir el daño recibido.",
+        "tags": [
+          "safety",
+          "hard",
+          "duo",
+          "sns"
+        ],
+        "priority": 8,
+        "icon": "/img/dangos/defensor-a.png"
+      },
+      {
+        "id": "medico-a",
+        "name": "Dango Medic (Hi)",
+        "name_es": "Estimulante",
+        "skill_es": "Dango médico (A)",
+        "effect": "Permite recuperar más salud al usar objetos curativos.",
+        "tags": [
+          "heal",
+          "duo",
+          "comfort",
+          "sns"
+        ],
+        "priority": 8,
+        "icon": "/img/dangos/medico-a.png"
+      },
+      {
+        "id": "refuerzo",
+        "name": "Dango Booster",
+        "name_es": "Mentolado",
+        "skill_es": "Dango refuerzo",
+        "effect": "Aumento temporal de ataque/defensa al comer (una vez por misión) / prep de salida.",
+        "tags": [
+          "attack",
+          "general",
+          "sns",
+          "db"
+        ],
+        "priority": 7,
+        "icon": "/img/dangos/refuerzo.png"
+      },
+      {
+        "id": "luchador",
+        "name": "Dango Fighter",
+        "name_es": "Reconstituyente",
+        "skill_es": "Dango luchador",
+        "effect": "Baja el gasto de resistencia al esquivar, bloquear u otras acciones.",
+        "tags": [
+          "stamina",
+          "sns",
+          "db",
+          "attack"
+        ],
+        "priority": 7,
+        "icon": "/img/dangos/luchador.png"
+      },
+      {
+        "id": "debilitador",
+        "name": "Dango Weakener",
+        "name_es": "De patata",
+        "skill_es": "Dango debilitador",
+        "effect": "Hace más probable que los monstruos grandes de la misión sean más débiles.",
+        "tags": [
+          "attack",
+          "multi",
+          "farm",
+          "db"
+        ],
+        "priority": 8,
+        "icon": "/img/dangos/debilitador.png"
+      },
+      {
+        "id": "adrenalina",
+        "name": "Dango Adrenaline",
+        "name_es": "Magnamalo",
+        "skill_es": "Dango adrenalina",
+        "effect": "Aumenta mucho el ataque cuando la salud está muy baja.",
+        "tags": [
+          "attack",
+          "risky",
+          "db"
+        ],
+        "priority": 4,
+        "icon": "/img/dangos/adrenalina.png"
+      },
+      {
+        "id": "pulidor",
+        "name": "Dango Polisher",
+        "name_es": "Fiero",
+        "skill_es": "Dango pulidor",
+        "effect": "Acelera el afilado de armas.",
+        "tags": [
+          "sharpness",
+          "db",
+          "sns"
+        ],
+        "priority": 7,
+        "icon": "/img/dangos/pulidor.png"
+      },
+      {
+        "id": "gloton",
+        "name": "Dango Glutton",
+        "name_es": "De piña",
+        "skill_es": "Dango glotón",
+        "effect": "Reduce el consumo de resistencia durante un tiempo si se come.",
+        "tags": [
+          "stamina",
+          "db",
+          "comfort"
+        ],
+        "priority": 6,
+        "icon": "/img/dangos/gloton.png"
+      },
+      {
+        "id": "currante",
+        "name": "Dango Celebratory",
+        "name_es": "De cacahuete prémium",
+        "skill_es": "Dango currante",
+        "effect": "Aumenta los objetos de recompensa al final de la misión.",
+        "tags": [
+          "farm",
+          "rewards",
+          "capture"
+        ],
+        "priority": 6,
+        "icon": "/img/dangos/currante.png"
+      },
+      {
+        "id": "lanzador",
+        "name": "Dango Hurler",
+        "name_es": "Amorcito",
+        "skill_es": "Dango lanzador",
+        "effect": "Aumenta el daño causado por los kunai / herramientas de lanzamiento.",
+        "tags": [
+          "capture",
+          "tools",
+          "duo",
+          "sns"
+        ],
+        "priority": 6,
+        "icon": "/img/dangos/lanzador.png"
+      },
+      {
+        "id": "piro",
+        "name": "Dango Bombardier",
+        "name_es": "Chispas",
+        "skill_es": "Dango piro",
+        "effect": "Mejora bombas de barril grandes a megabombas.",
+        "tags": [
+          "bombs",
+          "sleep",
+          "farm"
+        ],
+        "priority": 4,
+        "icon": "/img/dangos/piro.png"
+      },
+      {
+        "id": "inmunizador",
+        "name": "Dango Immunizer",
+        "name_es": "De cacao",
+        "skill_es": "Dango inmunizador",
+        "effect": "Recupera antes de las plagas / ayuda vs blights.",
+        "tags": [
+          "blight",
+          "comfort",
+          "elemental"
+        ],
+        "priority": 6,
+        "icon": "/img/dangos/inmunizador.png"
+      },
+      {
+        "id": "equilibrio",
+        "name": "Dango Feet",
+        "name_es": "Equilibrado",
+        "skill_es": "Dango equilibrio",
+        "effect": "Evita que puedan derribarte y te caigas al suelo.",
+        "tags": [
+          "mobility",
+          "map",
+          "safety"
+        ],
+        "priority": 3,
+        "icon": "/img/dangos/equilibrio.png"
+      },
+      {
+        "id": "volante",
+        "name": "Dango Flyer",
+        "name_es": "Chiclejoso",
+        "skill_es": "Dango volante",
+        "effect": "Aumenta el tiempo de parada en el aire.",
+        "tags": [
+          "mobility",
+          "wirebug"
+        ],
+        "priority": 4,
+        "icon": "/img/dangos/volante.png"
+      },
+      {
+        "id": "conector",
+        "name": "Dango Connector",
+        "name_es": "Creavínculos",
+        "skill_es": "Dango conector",
+        "effect": "Chocar los cinco o pedir pata mejora la defensa y el camarada.",
+        "tags": [
+          "wirebug",
+          "duo",
+          "sns",
+          "db"
+        ],
+        "priority": 5,
+        "icon": "/img/dangos/conector.png"
+      },
+      {
+        "id": "superrecuper",
+        "name": "Super Recovery Dango",
+        "name_es": "Escondite",
+        "skill_es": "Dango superrecuper.",
+        "effect": "Repone salud poco a poco si no te descubre un monstruo grande.",
+        "tags": [
+          "heal",
+          "comfort",
+          "hard"
+        ],
+        "priority": 6,
+        "icon": "/img/dangos/superrecuper.png"
+      },
+      {
+        "id": "reclamo",
+        "name": "Dango Bird Call",
+        "name_es": "Pío pío",
+        "skill_es": "Dango reclamo",
+        "effect": "Aumenta la probabilidad de que se te acerquen animaves (Spiribirds).",
+        "tags": [
+          "spiribird",
+          "prep",
+          "map"
+        ],
+        "priority": 5,
+        "icon": "/img/dangos/reclamo.png"
+      },
+      {
+        "id": "recolector",
+        "name": "Dango Gatherer",
+        "name_es": "Meloso",
+        "skill_es": "Dango recolector",
+        "effect": "Aumenta la cantidad de miel al recolectar.",
+        "tags": [
+          "farm",
+          "gather"
+        ],
+        "priority": 2,
+        "icon": "/img/dangos/recolector.png"
+      },
+      {
+        "id": "calculador",
+        "name": "Dango Calculator",
+        "name_es": "Kamura",
+        "skill_es": "Dango calculador",
+        "effect": "Aumenta los puntos Kamura al final de la misión.",
+        "tags": [
+          "farm",
+          "rewards"
+        ],
+        "priority": 5,
+        "icon": "/img/dangos/calculador.png"
+      },
+      {
+        "id": "revitalizador",
+        "name": "Dango Reviver",
+        "name_es": "Lunar",
+        "skill_es": "Dango revitalizador",
+        "effect": "Al desmayarte, restablece una vez la salud de aliados cercanos.",
+        "tags": [
+          "duo",
+          "heal",
+          "safety",
+          "sns"
+        ],
+        "priority": 7,
+        "icon": "/img/dangos/revitalizador.png"
+      },
+      {
+        "id": "cazador",
+        "name": "Dango Escape Artist",
+        "name_es": "Quemalenguas",
+        "skill_es": "Dango cazador",
+        "effect": "Reduce el gasto de resistencia al huir de monstruos grandes.",
+        "tags": [
+          "safety",
+          "grab",
+          "sns"
+        ],
+        "priority": 4,
+        "icon": "/img/dangos/cazador.png"
+      },
+      {
+        "id": "bateador",
+        "name": "Dango Temper",
+        "name_es": "Vertiginoso",
+        "skill_es": "Dango bateador",
+        "effect": "Hace que aturdir a los monstruos sea más fácil.",
+        "tags": [
+          "attack",
+          "parts",
+          "farm",
+          "sns"
+        ],
+        "priority": 6,
+        "icon": "/img/dangos/bateador.png"
+      }
+    ],
+    "presets": [
+      {
+        "id": "duo-safe",
+        "name": "Dúo seguro",
+        "when": "Misiones difíciles / elders / primer intento",
+        "slots": [
+          "asegurado",
+          "medico-a",
+          "defensor-a"
+        ]
+      },
+      {
+        "id": "farm-capture",
+        "name": "Farm + captura",
+        "when": "Investigaciones y farm de mats",
+        "slots": [
+          "debilitador",
+          "currante",
+          "lanzador"
+        ]
+      },
+      {
+        "id": "db-dps",
+        "name": "DB a full",
+        "when": "Dual Blades elemental agresivo",
+        "slots": [
+          "luchador",
+          "pulidor",
+          "gloton"
+        ]
+      },
+      {
+        "id": "sns-front",
+        "name": "SnS de frente",
+        "when": "Tankear aggro y openings",
+        "slots": [
+          "valor",
+          "refuerzo",
+          "bateador"
+        ]
+      },
+      {
+        "id": "anomaly",
+        "name": "Anomalía",
+        "when": "A4+ / Qurio / combates largos",
+        "slots": [
+          "asegurado",
+          "debilitador",
+          "superrecuper"
+        ]
+      }
+    ]
+  }
+}

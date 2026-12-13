@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Huntboard Rise · Companion de misión</title>
+  <meta name="description" content="Companion de caza para dúo SnS + Dual Blades en Monster Hunter Rise: Sunbreak" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ember" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <p class="brand-kicker">Sunbreak · MR 70</p>
+        <h1>Huntboard</h1>
+      </div>
+    </div>
+    <label class="search">
+      <span class="sr-only">Buscar monstruo, dango o zona</span>
+      <input id="global-search" type="search" placeholder="Buscar monstruo, dango, zona…" autocomplete="off" />
+    </label>
+    <div class="duo-pills" id="duo-pills"></div>
+  </header>
+
+  <nav class="dock" id="dock" aria-label="Secciones">
+    <button class="dock-btn active" data-view="ready">Misión</button>
+    <button class="dock-btn" data-view="set">Set</button>
+    <button class="dock-btn" data-view="dangos">Dangos</button>
+    <button class="dock-btn" data-view="atlas">Atlas</button>
+    <button class="dock-btn" data-view="builds">Builds</button>
+    <button class="dock-btn" data-view="zones">Zonas</button>
+    <button class="dock-btn" data-view="ruta">Ruta</button>
+  </nav>
+
+  <main id="app">
+    <section class="view active" id="view-ready">
+      <div class="ready-layout">
+        <aside class="panel picker-panel">
+          <div class="panel-head">
+            <h2>Elegí bosses</h2>
+            <p>Botón <strong>+ Agregar</strong> en cada uno (máx. 4)</p>
+          </div>
+          <div class="chip-row" id="priority-chips"></div>
+          <div class="monster-rail" id="monster-rail"></div>
+        </aside>
+
+        <section class="panel hunt-panel" id="hunt-panel">
+          <div class="hunt-party" id="hunt-party"></div>
+          <div class="empty-hunt" id="empty-hunt">
+            <p class="empty-title">Tu misión está vacía</p>
+            <ol class="how-to-add">
+              <li>En la lista de la izquierda (o arriba en el celu)</li>
+              <li>Tocá <strong>+ Agregar</strong> en cada boss</li>
+              <li>Acá vas a ver el briefing, dangos e ítems</li>
+            </ol>
+          </div>
+          <div class="hunt-content hidden" id="hunt-content"></div>
+        </section>
+
+        <aside class="panel prep-panel">
+          <div class="panel-head">
+            <h2>Antes de salir</h2>
+            <p>Dangos · checklist · kit</p>
+          </div>
+          <div id="dango-plan" class="dango-plan"></div>
+          <ul class="checklist" id="checklist"></ul>
+          <div class="quick-items" id="quick-items"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="view-set">
+      <div class="set-toolbar" id="set-toolbar"></div>
+      <div class="set-dual" id="set-map"></div>
+      <div class="set-details" id="set-details"></div>
+    </section>
+
+    <section class="view" id="view-dangos">
+      <div class="dangos-layout">
+        <div class="panel dangos-presets" id="dangos-presets"></div>
+        <div class="dangos-grid" id="dangos-grid"></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-atlas">
+      <div class="atlas-toolbar">
+        <div class="chip-row" id="element-filters"></div>
+        <div class="chip-row" id="threat-filters"></div>
+      </div>
+      <div class="atlas-grid" id="atlas-grid"></div>
+    </section>
+
+    <section class="view" id="view-builds">
+      <div class="builds-layout">
+        <div class="build-col" id="build-sns"></div>
+        <div class="build-col" id="build-db"></div>
+      </div>
+      <div class="panel skills-strip" id="skills-strip"></div>
+    </section>
+
+    <section class="view" id="view-zones">
+      <div class="zones-grid" id="zones-grid"></div>
+      <div class="panel zone-detail hidden" id="zone-detail"></div>
+    </section>
+
+    <section class="view" id="view-ruta">
+      <div class="ruta-layout">
+        <div class="panel ruta-hero" id="ruta-hero"></div>
+        <ol class="milestones" id="milestones"></ol>
+        <div class="panel duo-roles" id="duo-roles"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="drawer hidden" id="monster-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <button class="drawer-close" id="drawer-close" aria-label="Cerrar">×</button>
+    <div class="drawer-body" id="drawer-body"></div>
+  </div>
+  <div class="backdrop hidden" id="backdrop"></div>
+
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>

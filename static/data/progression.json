@@ -1,0 +1,79 @@
+{
+  "current_mr": 70,
+  "current_cap": 70,
+  "title": "Ruta MR 70 → Valstrax → MR100",
+  "milestones": [
+    {
+      "id": "mr70",
+      "mr": 70,
+      "title": "Tope MR 70 alcanzado",
+      "status": "done",
+      "tasks": [
+        "Quests M★6 e investigaciones hechas",
+        "Anomalía A4 disponible",
+        "Sets SnS raw + DB elemental montados"
+      ]
+    },
+    {
+      "id": "valstrax",
+      "mr": 70,
+      "title": "Urgent: Star at World's End",
+      "monster": "Crimson Glow Valstrax",
+      "status": "active",
+      "tasks": [
+        "Llevar DB hielo (o agua) + SnS raw/hielo",
+        "Derrotar Crimson Glow Valstrax",
+        "Subir tope MR a 100"
+      ]
+    },
+    {
+      "id": "mr100",
+      "mr": 100,
+      "title": "Camino a MR100",
+      "status": "next",
+      "tasks": [
+        "Spam anomaly + followers",
+        "Completar las 5 armas elementales DB",
+        "Augments Qurious en armas clave"
+      ]
+    },
+    {
+      "id": "scorned",
+      "mr": 100,
+      "title": "Urgent: Scorned Magnamalo",
+      "monster": "Scorned Magnamalo",
+      "status": "locked",
+      "tasks": [
+        "Derrotar Scorned Magnamalo",
+        "Abrir MR al 999"
+      ]
+    },
+    {
+      "id": "anomaly",
+      "mr": 70,
+      "title": "Anomaly Research",
+      "status": "active",
+      "tasks": [
+        "A4 YA (MR50+)",
+        "A5 en Anomaly Research Lv 81",
+        "A6 en Lv 111 · camino a Risen"
+      ]
+    }
+  ],
+  "pre_hunt_checklist": [
+    { "id": "ammo", "label": "Max Potion + Ancient Potion" },
+    { "id": "heal", "label": "Mega Potion x10 / Dust of Life" },
+    { "id": "buff", "label": "Demondrug / Armorskin (o Mega)" },
+    { "id": "dash", "label": "Dash Juice (DB) / Adamant Seed" },
+    { "id": "traps", "label": "Shock + Pitfall + Tranq (si no es elder)" },
+    { "id": "flash", "label": "Flash Bomb x3" },
+    { "id": "dung", "label": "Dung Bomb / Screamer según monstruo" },
+    { "id": "element", "label": "Arma elemental correcta (sobre todo DB)" },
+    { "id": "mantle", "label": "Revisar Switch Skills scrolls" },
+    { "id": "shockproof", "label": "Shockproof / Flinch Free en dúo" }
+  ],
+  "duo_roles": {
+    "sns": "Control de aggro, guardias, openings en cabeza, status oil.",
+    "db": "DPS elemental continuo, parts break, castigo de flancos y mounts."
+  }
+}

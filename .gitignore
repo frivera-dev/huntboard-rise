@@ -1,0 +1,11 @@
+/target/
+**/*.exe
+**/*.pdb
+.env
+.env.*
+*.log
+.tmp*
+.DS_Store
+Thumbs.db
+static/img/dangos/_cache_*
+static/img/dangos/_fextra_*

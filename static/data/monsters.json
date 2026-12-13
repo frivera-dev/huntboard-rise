@@ -1,0 +1,8229 @@
+[
+  {
+    "id": "aknosom",
+    "name": "Aknosom",
+    "name_es": "Aknosom",
+    "species": "birn wyvern",
+    "threat": 2,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "frost-islands"
+    ],
+    "icon": "/img/monsters/MHRise-Aknosom_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Aknosom"
+    ]
+  },
+  {
+    "id": "almudron",
+    "name": "Almudron",
+    "name_es": "Almudron",
+    "species": "leviathan",
+    "threat": 7,
+    "elements": [
+      "water"
+    ],
+    "ailments": [
+      "waterblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "sandy-plains",
+      "flooded-forest"
+    ],
+    "icon": "/img/monsters/MHRise-Almudron_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "a4",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Almudron"
+    ]
+  },
+  {
+    "id": "amatsu",
+    "name": "Amatsu",
+    "name_es": "Amatsu",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "water"
+    ],
+    "ailments": [
+      "Waterblight",
+      "Stun"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 2,
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Aletas",
+      "Cola"
+    ],
+    "locales": [
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Amatsu_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "late",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Amatsu"
+    ]
+  },
+  {
+    "id": "anjanath",
+    "name": "Anjanath",
+    "name_es": "Anjanath",
+    "species": "brute wyvern",
+    "threat": 4,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 2,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "sandy-plains",
+      "flooded-forest",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRise-Anjanath_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Anjanath"
+    ]
+  },
+  {
+    "id": "apex-arzuros",
+    "name": "Apex Arzuros",
+    "name_es": "Arzuros Apex",
+    "species": "fanged beast",
+    "threat": 6,
+    "elements": [],
+    "ailments": [],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "flooded-forest"
+    ],
+    "icon": "/img/monsters/MHRise-Apex_Arzuros_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Apex Arzuros",
+      "Arzuros Apex"
+    ]
+  },
+  {
+    "id": "apex-diablos",
+    "name": "Apex Diablos",
+    "name_es": "Diablos Apex",
+    "species": "flying wyvern",
+    "threat": 6,
+    "elements": [],
+    "ailments": [],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRise-Apex_Diablos_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Apex Diablos",
+      "Diablos Apex"
+    ]
+  },
+  {
+    "id": "apex-mizutsune",
+    "name": "Apex Mizutsune",
+    "name_es": "Mizutsune Apex",
+    "species": "leviathan",
+    "threat": 6,
+    "elements": [
+      "water"
+    ],
+    "ailments": [
+      "Waterblight",
+      "Bubble"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "flooded-forest",
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRise-Apex_Mizutsune_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Apex Mizutsune",
+      "Mizutsune Apex"
+    ]
+  },
+  {
+    "id": "apex-rathalos",
+    "name": "Apex Rathalos",
+    "name_es": "Rathalos Apex",
+    "species": "flying wyvern",
+    "threat": 6,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRise-Apex_Rathalos_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Apex Rathalos",
+      "Rathalos Apex"
+    ]
+  },
+  {
+    "id": "apex-rathian",
+    "name": "Apex Rathian",
+    "name_es": "Rathian Apex",
+    "species": "flying wyvern",
+    "threat": 6,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains",
+      "flooded-forest"
+    ],
+    "icon": "/img/monsters/MHRise-Apex_Rathian_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Apex Rathian",
+      "Rathian Apex"
+    ]
+  },
+  {
+    "id": "apex-zinogre",
+    "name": "Apex Zinogre",
+    "name_es": "Zinogre Apex",
+    "species": "fanged wyvern",
+    "threat": 6,
+    "elements": [
+      "thunder"
+    ],
+    "ailments": [
+      "Thunderblight"
+    ],
+    "resistances": [
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "frost-islands"
+    ],
+    "icon": "/img/monsters/MHRise-Apex_Zinogre_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Apex Zinogre",
+      "Zinogre Apex"
+    ]
+  },
+  {
+    "id": "arzuros",
+    "name": "Arzuros",
+    "name_es": "Arzuros",
+    "species": "fanged beast",
+    "threat": 2,
+    "elements": [],
+    "ailments": [],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "poison",
+        "stars": 3,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 2,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 3,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 3,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 2,
+        "label": "Agotamiento"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "flooded-forest",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRise-Arzuros_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Arzuros"
+    ]
+  },
+  {
+    "id": "astalos",
+    "name": "Astalos",
+    "name_es": "Astalos",
+    "species": "flying wyvern",
+    "threat": 7,
+    "elements": [
+      "thunder"
+    ],
+    "ailments": [
+      "else"
+    ],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "flooded-forest",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Astalos_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Astalos"
+    ]
+  },
+  {
+    "id": "aurora-somnacanth",
+    "name": "Aurora Somnacanth",
+    "name_es": "Somnacanth Aurora",
+    "species": "leviathan",
+    "threat": 6,
+    "elements": [
+      "ice"
+    ],
+    "ailments": [
+      "else"
+    ],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 2,
+        "label": "Fuego"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 2,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "frost-islands",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRS-Aurora_Somnacanth_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "a4",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Aurora Somnacanth",
+      "Somnacanth Aurora"
+    ]
+  },
+  {
+    "id": "barioth",
+    "name": "Barioth",
+    "name_es": "Barioth",
+    "species": "flying wyvern",
+    "threat": 5,
+    "elements": [
+      "ice"
+    ],
+    "ailments": [
+      "iceblight"
+    ],
+    "resistances": [
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "frost-islands",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRise-Barioth_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "a4",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Barioth"
+    ]
+  },
+  {
+    "id": "barroth",
+    "name": "Barroth",
+    "name_es": "Barroth",
+    "species": "brute wyvern",
+    "threat": 3,
+    "elements": [
+      "water"
+    ],
+    "ailments": [
+      "waterblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 3,
+        "label": "Veneno"
+      },
+      {
+        "element": "paralysis",
+        "stars": 3,
+        "label": "Parálisis"
+      },
+      {
+        "element": "blast",
+        "stars": 3,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRise-Barroth_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Barroth"
+    ]
+  },
+  {
+    "id": "basarios",
+    "name": "Basarios",
+    "name_es": "Basarios",
+    "species": "flying wyvern",
+    "threat": 3,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Poison",
+      "Sleep"
+    ],
+    "resistances": [],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "sleep",
+        "stars": 3,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns",
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRise-Basarios_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Basarios"
+    ]
+  },
+  {
+    "id": "bazelgeuse",
+    "name": "Bazelgeuse",
+    "name_es": "Bazelgeuse",
+    "species": "flying wyvern",
+    "threat": 8,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "frost-islands",
+      "sandy-plains",
+      "flooded-forest",
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRise-Bazelgeuse_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Bazelgeuse"
+    ]
+  },
+  {
+    "id": "bishaten",
+    "name": "Bishaten",
+    "name_es": "Bishaten",
+    "species": "fanged beast",
+    "threat": 3,
+    "elements": [],
+    "ailments": [
+      "Poison",
+      "Stun"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "flooded-forest"
+    ],
+    "icon": "/img/monsters/MHRise-Bishaten_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Bishaten"
+    ]
+  },
+  {
+    "id": "blood-orange-bishaten",
+    "name": "Blood Orange Bishaten",
+    "name_es": "Bishaten Naranja Sanguínea",
+    "species": "fanged beast",
+    "threat": 6,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "else"
+    ],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 2,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "citadel",
+      "frost-islands"
+    ],
+    "icon": "/img/monsters/MHRS-Blood_Orange_Bishaten_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Bishaten Naranja Sanguínea",
+      "Blood Orange Bishaten"
+    ]
+  },
+  {
+    "id": "chameleos",
+    "name": "Chameleos",
+    "name_es": "Chameleos",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [],
+    "ailments": [
+      "Venom"
+    ],
+    "resistances": [
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 2,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "flooded-forest",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRise-Chameleos_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Chameleos"
+    ]
+  },
+  {
+    "id": "chaotic-gore-magala",
+    "name": "Chaotic Gore Magala",
+    "name_es": "Gore Magala Caótico",
+    "species": "??? / elder-adjacent",
+    "threat": 10,
+    "elements": [],
+    "ailments": [
+      "Frenzy",
+      "Dragonblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Chaotic_Gore_Magala_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "late",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Chaotic Gore Magala",
+      "Gore Magala Caótico"
+    ]
+  },
+  {
+    "id": "crimson-glow-valstrax",
+    "name": "Crimson Glow Valstrax",
+    "name_es": "Valstrax Resplandor Carmesí",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "dragon"
+    ],
+    "ailments": [
+      "Dragonblight"
+    ],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Pechera",
+      "Alas",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "frost-islands",
+      "sandy-plains",
+      "flooded-forest",
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRise-Crimson_Glow_Valstrax_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "urgent-next",
+    "tips": [
+      "Urgente de MR70: sube de 65→70 con investigaciones/anomalía y quests M6.",
+      "Rompe pechera/alas para bajar agresividad del modo dragon.",
+      "DB: lleva hielo o agua. SnS: raw Phecda o elemental hielo.",
+      "Evita quedarte delante durante thrusters; usa Wirefall con timing.",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Crimson Glow Valstrax",
+      "Valstrax Resplandor Carmesí"
+    ]
+  },
+  {
+    "id": "daimyo-hermitaur",
+    "name": "Daimyo Hermitaur",
+    "name_es": "Daimyo Hermitaur",
+    "species": "carapaceon",
+    "threat": 6,
+    "elements": [
+      "water"
+    ],
+    "ailments": [
+      "Waterblight"
+    ],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 3,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 2,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "flooded-forest",
+      "sandy-plains",
+      "jungle",
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRS-Daimyo_Hermitaur_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Daimyo Hermitaur"
+    ]
+  },
+  {
+    "id": "diablos",
+    "name": "Diablos",
+    "name_es": "Diablos",
+    "species": "flying wyvern",
+    "threat": 7,
+    "elements": [],
+    "ailments": [],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "paralysis",
+        "stars": 3,
+        "label": "Parálisis"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Alas",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRise-Diablos_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Diablos"
+    ]
+  },
+  {
+    "id": "espinas",
+    "name": "Espinas",
+    "name_es": "Espinas",
+    "species": "flying wyvern",
+    "threat": 7,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Paralysis",
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Espalda",
+      "Cola"
+    ],
+    "locales": [
+      "jungle",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRS-Espinas_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "farm",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Espinas"
+    ]
+  },
+  {
+    "id": "flaming-espinas",
+    "name": "Flaming Espinas",
+    "name_es": "Espinas Llameante",
+    "species": "flying wyvern",
+    "threat": 9,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 2,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns",
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Flaming_Espinas_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "anomaly-farm",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Espinas Llameante",
+      "Flaming Espinas"
+    ]
+  },
+  {
+    "id": "furious-rajang",
+    "name": "Furious Rajang",
+    "name_es": "Rajang Furioso",
+    "species": "fanged beast",
+    "threat": 9,
+    "elements": [
+      "thunder"
+    ],
+    "ailments": [
+      "Thunderblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Brazos"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "frost-islands",
+      "sandy-plains",
+      "flooded-forest",
+      "lava-caverns",
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Furious_Rajang_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "recent",
+    "tips": [
+      "Ya desbloqueado en vuestra ruta (tope MR70). Buen farm de materiales de poder.",
+      "Debilidad clara a Hielo. No abuses del Shock Trap en modo enfurecido armado.",
+      "SnS: Guard + Offensive Guard ayudan mucho. DB: mantén Demon Mode en flancos.",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Furious Rajang",
+      "Rajang Furioso"
+    ]
+  },
+  {
+    "id": "gaismagorm",
+    "name": "Gaismagorm",
+    "name_es": "Gaismagorm",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [],
+    "ailments": [
+      "Blastblight",
+      "Bloodblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Brazos",
+      "Cola"
+    ],
+    "locales": [
+      "inferno"
+    ],
+    "icon": "/img/monsters/MHRS-Gaismagorm_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "story",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Gaismagorm"
+    ]
+  },
+  {
+    "id": "garangolm",
+    "name": "Garangolm",
+    "name_es": "Garangolm",
+    "species": "fanged beast",
+    "threat": 7,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Blastblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 2,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "flooded-forest",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRS-Garangolm_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "a4",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Garangolm"
+    ]
+  },
+  {
+    "id": "gold-rathian",
+    "name": "Gold Rathian",
+    "name_es": "Rathian Dorada",
+    "species": "flying wyvern",
+    "threat": 9,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "sandy-plains",
+      "flooded-forest",
+      "lava-caverns",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Gold_Rathian_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "anomaly-farm",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Gold Rathian",
+      "Rathian Dorada"
+    ]
+  },
+  {
+    "id": "gore-magala",
+    "name": "Gore Magala",
+    "name_es": "Gore Magala",
+    "species": "???",
+    "threat": 8,
+    "elements": [],
+    "ailments": [
+      "Frenzy Virus"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 2,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Antenas",
+      "Alas",
+      "Cola"
+    ],
+    "locales": [
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Gore_Magala_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "farm",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Gore Magala"
+    ]
+  },
+  {
+    "id": "goss-harag",
+    "name": "Goss Harag",
+    "name_es": "Goss Harag",
+    "species": "fanged beast",
+    "threat": 7,
+    "elements": [
+      "ice"
+    ],
+    "ailments": [
+      "iceblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "frost-islands",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRise-Goss_Harag_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "a4",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Goss Harag"
+    ]
+  },
+  {
+    "id": "great-baggi",
+    "name": "Great Baggi",
+    "name_es": "Gran Baggi",
+    "species": "bird wyvern",
+    "threat": 2,
+    "elements": [],
+    "ailments": [
+      "sleep"
+    ],
+    "resistances": [
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "paralysis",
+        "stars": 3,
+        "label": "Parálisis"
+      },
+      {
+        "element": "blast",
+        "stars": 3,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 3,
+        "label": "Agotamiento"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "frost-islands"
+    ],
+    "icon": "/img/monsters/MHRise-Great_Baggi_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Gran Baggi",
+      "Great Baggi"
+    ]
+  },
+  {
+    "id": "great-izuchi",
+    "name": "Great Izuchi",
+    "name_es": "Gran Izuchi",
+    "species": "bird wyvern",
+    "threat": 2,
+    "elements": [],
+    "ailments": [],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "poison",
+        "stars": 3,
+        "label": "Veneno"
+      },
+      {
+        "element": "paralysis",
+        "stars": 3,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 3,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 3,
+        "label": "Agotamiento"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRise-Great_Izuchi_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Gran Izuchi",
+      "Great Izuchi"
+    ]
+  },
+  {
+    "id": "great-wroggi",
+    "name": "Great Wroggi",
+    "name_es": "Gran Wroggi",
+    "species": "bird wyvern",
+    "threat": 2,
+    "elements": [],
+    "ailments": [
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "paralysis",
+        "stars": 3,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 3,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRise-Great_Wroggi_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Gran Wroggi",
+      "Great Wroggi"
+    ]
+  },
+  {
+    "id": "jyuratodus",
+    "name": "Jyuratodus",
+    "name_es": "Jyuratodus",
+    "species": "piscine wyvern",
+    "threat": 4,
+    "elements": [
+      "water"
+    ],
+    "ailments": [
+      "waterblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "stun",
+        "stars": 2,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "exhaust",
+        "stars": 3,
+        "label": "Agotamiento"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "flooded-forest",
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRise-Jyuratodus_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Jyuratodus"
+    ]
+  },
+  {
+    "id": "khezu",
+    "name": "Khezu",
+    "name_es": "Khezu",
+    "species": "flying wyvern",
+    "threat": 3,
+    "elements": [
+      "thunder"
+    ],
+    "ailments": [
+      "thunderblight"
+    ],
+    "resistances": [
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "poison",
+        "stars": 3,
+        "label": "Veneno"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "frost-islands",
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRise-Khezu_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Khezu"
+    ]
+  },
+  {
+    "id": "kulu-ya-ku",
+    "name": "Kulu-Ya-Ku",
+    "name_es": "Kulu-Ya-Ku",
+    "species": "bird wyvern",
+    "threat": 2,
+    "elements": [],
+    "ailments": [],
+    "resistances": [],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "stun",
+        "stars": 2,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains",
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRise-Kulu-Ya-Ku_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Kulu-Ya-Ku"
+    ]
+  },
+  {
+    "id": "kushala-daora",
+    "name": "Kushala Daora",
+    "name_es": "Kushala Daora",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [],
+    "ailments": [
+      "Iceblight",
+      "Dragonblight"
+    ],
+    "resistances": [
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "blast",
+        "stars": 3,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "frost-islands",
+      "sandy-plains",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRise-Kushala_Daora_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Kushala Daora"
+    ]
+  },
+  {
+    "id": "lagombi",
+    "name": "Lagombi",
+    "name_es": "Lagombi",
+    "species": "fanged beast",
+    "threat": 2,
+    "elements": [
+      "ice"
+    ],
+    "ailments": [
+      "iceblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "poison",
+        "stars": 3,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 2,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 3,
+        "label": "Parálisis"
+      },
+      {
+        "element": "blast",
+        "stars": 3,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "frost-islands"
+    ],
+    "icon": "/img/monsters/MHRise-Lagombi_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Lagombi"
+    ]
+  },
+  {
+    "id": "lucent-nargacuga",
+    "name": "Lucent Nargacuga",
+    "name_es": "Nargacuga Lucente",
+    "species": "flying wyvern",
+    "threat": 9,
+    "elements": [],
+    "ailments": [
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "lava-caverns",
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Lucent_Nargacuga_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "anomaly-farm",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Lucent Nargacuga",
+      "Nargacuga Lucente"
+    ]
+  },
+  {
+    "id": "lunagaron",
+    "name": "Lunagaron",
+    "name_es": "Lunagaron",
+    "species": "fanged wyvern",
+    "threat": 7,
+    "elements": [
+      "ice"
+    ],
+    "ailments": [
+      "else"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 2,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Patas delanteras",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "frost-islands",
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Lunagaron_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "farm",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Lunagaron"
+    ]
+  },
+  {
+    "id": "magma-almudron",
+    "name": "Magma Almudron",
+    "name_es": "Almudron de Magma",
+    "species": "leviathan",
+    "threat": 6,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "else"
+    ],
+    "resistances": [
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 2,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRS-Magma_Almudron_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Almudron de Magma",
+      "Magma Almudron"
+    ]
+  },
+  {
+    "id": "magnamalo",
+    "name": "Magnamalo",
+    "name_es": "Magnamalo",
+    "species": "fanged wyvern",
+    "threat": 7,
+    "elements": [],
+    "ailments": [
+      "Hellfireblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Brazo",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "flooded-forest",
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRise-Magnamalo_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "a4",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Magnamalo"
+    ]
+  },
+  {
+    "id": "malzeno",
+    "name": "Malzeno",
+    "name_es": "Malzeno",
+    "species": "elder dragon",
+    "threat": 8,
+    "elements": [
+      "else"
+    ],
+    "ailments": [
+      "Bloodblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 2,
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Alas",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "lava-caverns",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRS-Malzeno_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "farm",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Malzeno"
+    ]
+  },
+  {
+    "id": "mizutsune",
+    "name": "Mizutsune",
+    "name_es": "Mizutsune",
+    "species": "leviathan",
+    "threat": 5,
+    "elements": [
+      "water"
+    ],
+    "ailments": [
+      "waterblight",
+      "bubble"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "flooded-forest"
+    ],
+    "icon": "/img/monsters/MHRise-Mizutsune_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Mizutsune"
+    ]
+  },
+  {
+    "id": "nargacuga",
+    "name": "Nargacuga",
+    "name_es": "Nargacuga",
+    "species": "flying wyvern",
+    "threat": 5,
+    "elements": [],
+    "ailments": [],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 2,
+        "label": "Fuego"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola",
+      "Alas"
+    ],
+    "locales": [
+      "flooded-forest",
+      "jungle",
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRise-Nargacuga_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "a4",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Nargacuga"
+    ]
+  },
+  {
+    "id": "narwa-the-allmother",
+    "name": "Narwa The Allmother",
+    "name_es": "Narwa la Madre de Todo",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "thunder"
+    ],
+    "ailments": [
+      "Thunderblight"
+    ],
+    "resistances": [
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "coral-palace"
+    ],
+    "icon": "/img/monsters/MHRise-Narwa_The_Allmother_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Narwa The Allmother",
+      "Narwa la Madre de Todo"
+    ]
+  },
+  {
+    "id": "primordial-malzeno",
+    "name": "Primordial Malzeno",
+    "name_es": "Malzeno Primordial",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "dragon"
+    ],
+    "ailments": [
+      "Bloodblight",
+      "Dragonblight"
+    ],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 2,
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Alas",
+      "Cola"
+    ],
+    "locales": [
+      "citadel",
+      "jungle",
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRS-Primordial_Malzeno_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "late",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Malzeno Primordial",
+      "Primordial Malzeno"
+    ]
+  },
+  {
+    "id": "pukei-pukei",
+    "name": "Pukei-Pukei",
+    "name_es": "Pukei-Pukei",
+    "species": "bird wyvern",
+    "threat": 3,
+    "elements": [],
+    "ailments": [
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "paralysis",
+        "stars": 3,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 3,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains",
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRise-Pukei-Pukei_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Pukei-Pukei"
+    ]
+  },
+  {
+    "id": "pyre-rakna-kadaki",
+    "name": "Pyre Rakna-Kadaki",
+    "name_es": "Rakna-Kadaki Pírea",
+    "species": "temnoceran",
+    "threat": 6,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "webbed"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "stun",
+        "stars": 2,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 2,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRS-Pyre_Rakna-Kadaki_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Pyre Rakna-Kadaki",
+      "Rakna-Kadaki Pírea"
+    ]
+  },
+  {
+    "id": "rajang",
+    "name": "Rajang",
+    "name_es": "Rajang",
+    "species": "fanged beast",
+    "threat": 8,
+    "elements": [
+      "thunder"
+    ],
+    "ailments": [
+      "Thunderblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "frost-islands",
+      "sandy-plains",
+      "flooded-forest",
+      "lava-caverns",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRise-Rajang_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Rajang"
+    ]
+  },
+  {
+    "id": "rakna-kadaki",
+    "name": "Rakna-Kadaki",
+    "name_es": "Rakna-Kadaki",
+    "species": "temnoceran",
+    "threat": 7,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns",
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRise-Rakna-Kadaki_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "a4",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Rakna-Kadaki"
+    ]
+  },
+  {
+    "id": "rathalos",
+    "name": "Rathalos",
+    "name_es": "Rathalos",
+    "species": "flying wyvern",
+    "threat": 5,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Alas",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "lava-caverns",
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRise-Rathalos_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Rathalos"
+    ]
+  },
+  {
+    "id": "rathian",
+    "name": "Rathian",
+    "name_es": "Rathian",
+    "species": "flying wyvern",
+    "threat": 4,
+    "elements": [
+      "fire",
+      "poison"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains",
+      "flooded-forest",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRise-Rathian_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": true,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Rathian"
+    ]
+  },
+  {
+    "id": "risen-chameleos",
+    "name": "Risen Chameleos",
+    "name_es": "Chameleos Ascendido",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [],
+    "ailments": [
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 2,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "flooded-forest",
+      "jungle",
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRS-Risen_Chameleos_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "risen",
+    "tips": [
+      "Risen Elder: requiere alto Anomaly Research Level.",
+      "Lleva max resists + Defiance / Embolden según arma.",
+      "Prioridad: subir AR con investigaciones A4+ antes de forzar Risen.",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Chameleos Ascendido",
+      "Risen Chameleos"
+    ]
+  },
+  {
+    "id": "risen-crimson-glow-valstrax",
+    "name": "Risen Crimson Glow Valstrax",
+    "name_es": "Valstrax Resplandor Carmesí Ascendido",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "dragon"
+    ],
+    "ailments": [
+      "Dragonblight"
+    ],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "lava-caverns",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRS-Risen_Crimson_Glow_Valstrax_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "risen",
+    "tips": [
+      "Risen Elder: requiere alto Anomaly Research Level.",
+      "Lleva max resists + Defiance / Embolden según arma.",
+      "Prioridad: subir AR con investigaciones A4+ antes de forzar Risen.",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Risen Crimson Glow Valstrax",
+      "Valstrax Resplandor Carmesí Ascendido"
+    ]
+  },
+  {
+    "id": "risen-kushala-daora",
+    "name": "Risen Kushala Daora",
+    "name_es": "Kushala Daora Ascendido",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [],
+    "ailments": [
+      "Defense Down"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "frost-islands",
+      "citadel",
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRS-Risen_Kushala_Daora_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "risen",
+    "tips": [
+      "Risen Elder: requiere alto Anomaly Research Level.",
+      "Lleva max resists + Defiance / Embolden según arma.",
+      "Prioridad: subir AR con investigaciones A4+ antes de forzar Risen.",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Kushala Daora Ascendido",
+      "Risen Kushala Daora"
+    ]
+  },
+  {
+    "id": "risen-shagaru-magala",
+    "name": "Risen Shagaru Magala",
+    "name_es": "Shagaru Magala Ascendido",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [],
+    "ailments": [
+      "Frenzy"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 2,
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Risen_Shagaru_Magala_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "risen",
+    "tips": [
+      "Risen Elder: requiere alto Anomaly Research Level.",
+      "Lleva max resists + Defiance / Embolden según arma.",
+      "Prioridad: subir AR con investigaciones A4+ antes de forzar Risen.",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Risen Shagaru Magala",
+      "Shagaru Magala Ascendido"
+    ]
+  },
+  {
+    "id": "risen-teostra",
+    "name": "Risen Teostra",
+    "name_es": "Teostra Ascendido",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Blastblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "blast",
+        "stars": 1,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns",
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRS-Risen_Teostra_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "risen",
+    "tips": [
+      "Risen Elder: requiere alto Anomaly Research Level.",
+      "Lleva max resists + Defiance / Embolden según arma.",
+      "Prioridad: subir AR con investigaciones A4+ antes de forzar Risen.",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Risen Teostra",
+      "Teostra Ascendido"
+    ]
+  },
+  {
+    "id": "royal-ludroth",
+    "name": "Royal Ludroth",
+    "name_es": "Ludroth Real",
+    "species": "leviathan",
+    "threat": 3,
+    "elements": [
+      "water"
+    ],
+    "ailments": [
+      "waterblight"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "flooded-forest",
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRise-Royal_Ludroth_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Ludroth Real",
+      "Royal Ludroth"
+    ]
+  },
+  {
+    "id": "scorned-magnamalo",
+    "name": "Scorned Magnamalo",
+    "name_es": "Magnamalo Desdeñado",
+    "species": "fanged wyvern",
+    "threat": 9,
+    "elements": [],
+    "ailments": [
+      "Hellfireblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 2,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "lava-caverns",
+      "citadel",
+      "flooded-forest"
+    ],
+    "icon": "/img/monsters/MHRS-Scorned_Magnamalo_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "goal-mr100",
+    "tips": [
+      "Meta de MR100. Todavía no urgente, pero sirve como norte de progresión.",
+      "Agua es tu mejor amigo. Rompe cola y brazos hellfire.",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Magnamalo Desdeñado",
+      "Scorned Magnamalo"
+    ]
+  },
+  {
+    "id": "seething-bazelgeuse",
+    "name": "Seething Bazelgeuse",
+    "name_es": "Bazelgeuse Hirviente",
+    "species": "unknown",
+    "threat": 9,
+    "elements": [
+      "blast",
+      "fire"
+    ],
+    "ailments": [
+      "Blastblight",
+      "Fireblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 3,
+        "label": "Sueño"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns",
+      "citadel",
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRS-Seething_Bazelgeuse_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "anomaly-farm",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Bazelgeuse Hirviente",
+      "Seething Bazelgeuse"
+    ]
+  },
+  {
+    "id": "seregios",
+    "name": "Seregios",
+    "name_es": "Seregios",
+    "species": "flying wyvern",
+    "threat": 7,
+    "elements": [],
+    "ailments": [
+      "Bleed"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 1,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 3,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Patas",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains",
+      "citadel",
+      "jungle",
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRS-Seregios_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Seregios"
+    ]
+  },
+  {
+    "id": "shagaru-magala",
+    "name": "Shagaru Magala",
+    "name_es": "Shagaru Magala",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [],
+    "ailments": [
+      "Frenzy"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 2,
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "poison",
+        "stars": 2,
+        "label": "Veneno"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Alas",
+      "Cola"
+    ],
+    "locales": [
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Shagaru_Magala_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "farm",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Shagaru Magala"
+    ]
+  },
+  {
+    "id": "shogun-ceanataur",
+    "name": "Shogun Ceanataur",
+    "name_es": "Shogun Ceanataur",
+    "species": "carapaceon",
+    "threat": 6,
+    "elements": [
+      "water"
+    ],
+    "ailments": [
+      "Bleed"
+    ],
+    "resistances": [
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 2,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 2,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "flooded-forest",
+      "jungle",
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRS-Shogun_Ceanataur_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Shogun Ceanataur"
+    ]
+  },
+  {
+    "id": "silver-rathalos",
+    "name": "Silver Rathalos",
+    "name_es": "Rathalos Plateado",
+    "species": "flying wyvern",
+    "threat": 9,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Poison"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 2,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 2,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns",
+      "citadel",
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRS-Silver_Rathalos_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "anomaly-farm",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Rathalos Plateado",
+      "Silver Rathalos"
+    ]
+  },
+  {
+    "id": "somnacanth",
+    "name": "Somnacanth",
+    "name_es": "Somnacanth",
+    "species": "leviathan",
+    "threat": 4,
+    "elements": [],
+    "ailments": [
+      "blastblight",
+      "sleep",
+      "Stun"
+    ],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "fire",
+        "stars": 1,
+        "label": "Fuego"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "flooded-forest",
+      "frost-islands"
+    ],
+    "icon": "/img/monsters/MHRise-Somnacanth_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Somnacanth"
+    ]
+  },
+  {
+    "id": "teostra",
+    "name": "Teostra",
+    "name_es": "Teostra",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight",
+      "Blastblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 2,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "lava-caverns",
+      "sandy-plains"
+    ],
+    "icon": "/img/monsters/MHRise-Teostra_icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Teostra"
+    ]
+  },
+  {
+    "id": "tetranadon",
+    "name": "Tetranadon",
+    "name_es": "Tetranadon",
+    "species": "amphibian",
+    "threat": 2,
+    "elements": [],
+    "ailments": [],
+    "resistances": [
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "paralysis",
+        "stars": 3,
+        "label": "Parálisis"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "frost-islands",
+      "flooded-forest"
+    ],
+    "icon": "/img/monsters/MHRise-Tetranadon_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Tetranadon"
+    ]
+  },
+  {
+    "id": "thunder-serpent-narwa",
+    "name": "Thunder Serpent Narwa",
+    "name_es": "Serpiente del Trueno Narwa",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "thunder"
+    ],
+    "ailments": [
+      "Thunderblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      },
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "coral-palace"
+    ],
+    "icon": "/img/monsters/MHRise-Thunder_Serpent_Narwa_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Serpiente del Trueno Narwa",
+      "Thunder Serpent Narwa"
+    ]
+  },
+  {
+    "id": "tigrex",
+    "name": "Tigrex",
+    "name_es": "Tigrex",
+    "species": "flying wyvern",
+    "threat": 7,
+    "elements": [],
+    "ailments": [],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      }
+    ],
+    "best_element": "thunder",
+    "best_element_label": "Rayo",
+    "weak_parts": [
+      "Cabeza",
+      "Patas delanteras",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains",
+      "frost-islands",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRise-Tigrex_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Rayo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "thunder",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "thunder",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Tigrex"
+    ]
+  },
+  {
+    "id": "tobi-kadachi",
+    "name": "Tobi-Kadachi",
+    "name_es": "Tobi-Kadachi",
+    "species": "fanged wyvern",
+    "threat": 4,
+    "elements": [
+      "thunder"
+    ],
+    "ailments": [
+      "Thunderblight"
+    ],
+    "resistances": [
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "fire",
+        "stars": 2,
+        "label": "Fuego"
+      },
+      {
+        "element": "ice",
+        "stars": 1,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 3,
+        "label": "Veneno"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRise-Tobi-Kadachi_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Tobi-Kadachi"
+    ]
+  },
+  {
+    "id": "velkhana",
+    "name": "Velkhana",
+    "name_es": "Velkhana",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "ice"
+    ],
+    "ailments": [
+      "Iceblight"
+    ],
+    "resistances": [
+      {
+        "element": "ice",
+        "label": "Hielo"
+      },
+      {
+        "element": "water",
+        "label": "Agua"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "fire",
+        "stars": 3,
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "stars": 2,
+        "label": "Dragón"
+      },
+      {
+        "element": "thunder",
+        "stars": 1,
+        "label": "Rayo"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "fire",
+    "best_element_label": "Fuego",
+    "weak_parts": [
+      "Cabeza",
+      "Alas",
+      "Cola"
+    ],
+    "locales": [
+      "frost-islands",
+      "citadel"
+    ],
+    "icon": "/img/monsters/MHRS-Velkhana_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "late",
+    "tips": [
+      "Elemento recomendado: Fuego.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "fire",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "fire",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Velkhana"
+    ]
+  },
+  {
+    "id": "violet-mizutsune",
+    "name": "Violet Mizutsune",
+    "name_es": "Mizutsune Violeta",
+    "species": "leviathan",
+    "threat": 9,
+    "elements": [
+      "fire"
+    ],
+    "ailments": [
+      "Fireblight"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "thunder",
+        "stars": 3,
+        "label": "Rayo"
+      },
+      {
+        "element": "water",
+        "stars": 2,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 3,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "flooded-forest",
+      "citadel",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRS-Violet_Mizutsune_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "anomaly-farm",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Mizutsune Violeta",
+      "Violet Mizutsune"
+    ]
+  },
+  {
+    "id": "volvidon",
+    "name": "Volvidon",
+    "name_es": "Volvidon",
+    "species": "fanged beast",
+    "threat": 3,
+    "elements": [],
+    "ailments": [
+      "Paralysis"
+    ],
+    "resistances": [
+      {
+        "element": "fire",
+        "label": "Fuego"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 3,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "stun",
+        "stars": 2,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      }
+    ],
+    "best_element": "water",
+    "best_element_label": "Agua",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "sandy-plains",
+      "lava-caverns"
+    ],
+    "icon": "/img/monsters/MHRise-Volvidon_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Agua.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "water",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "water",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Volvidon"
+    ]
+  },
+  {
+    "id": "wind-serpent-ibushi",
+    "name": "Wind Serpent Ibushi",
+    "name_es": "Serpiente del Viento Ibushi",
+    "species": "elder dragon",
+    "threat": 10,
+    "elements": [
+      "dragon"
+    ],
+    "ailments": [
+      "Dragonblight"
+    ],
+    "resistances": [
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "ice",
+        "label": "Hielo"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "dragon",
+        "stars": 3,
+        "label": "Dragón"
+      },
+      {
+        "element": "fire",
+        "stars": 2,
+        "label": "Fuego"
+      },
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 0,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "paralysis",
+        "stars": 1,
+        "label": "Parálisis"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 1,
+        "label": "Explosión"
+      },
+      {
+        "element": "fireblight",
+        "stars": 2,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 1,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "dragon",
+    "best_element_label": "Dragón",
+    "weak_parts": [
+      "Cabeza",
+      "Cola"
+    ],
+    "locales": [
+      "shrine-ruins"
+    ],
+    "icon": "/img/monsters/MHRise-Wind_Serpent_Ibushi_Icon.png",
+    "is_elder": true,
+    "traps": {
+      "shock": false,
+      "pitfall": false,
+      "flash": true,
+      "note": "Anciano: no se captura. Flash y Sonic según especie."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Dragón.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "No se captura. Lleva Flash Bombs y Max Potions de sobra."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "dragon",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "dragon",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Serpiente del Viento Ibushi",
+      "Wind Serpent Ibushi"
+    ]
+  },
+  {
+    "id": "zinogre",
+    "name": "Zinogre",
+    "name_es": "Zinogre",
+    "species": "fanged wyvern",
+    "threat": 5,
+    "elements": [
+      "thunder"
+    ],
+    "ailments": [
+      "Thunderblight"
+    ],
+    "resistances": [
+      {
+        "element": "thunder",
+        "label": "Rayo"
+      },
+      {
+        "element": "dragon",
+        "label": "Dragón"
+      }
+    ],
+    "weaknesses": [
+      {
+        "element": "water",
+        "stars": 1,
+        "label": "Agua"
+      },
+      {
+        "element": "ice",
+        "stars": 2,
+        "label": "Hielo"
+      },
+      {
+        "element": "poison",
+        "stars": 1,
+        "label": "Veneno"
+      },
+      {
+        "element": "stun",
+        "stars": 1,
+        "label": "Aturdimiento"
+      },
+      {
+        "element": "sleep",
+        "stars": 1,
+        "label": "Sueño"
+      },
+      {
+        "element": "blast",
+        "stars": 2,
+        "label": "Explosión"
+      },
+      {
+        "element": "exhaust",
+        "stars": 1,
+        "label": "Agotamiento"
+      },
+      {
+        "element": "fireblight",
+        "stars": 1,
+        "label": "Plaga de fuego"
+      },
+      {
+        "element": "waterblight",
+        "stars": 1,
+        "label": "Plaga de agua"
+      },
+      {
+        "element": "thunderblight",
+        "stars": 1,
+        "label": "Plaga de rayo"
+      },
+      {
+        "element": "iceblight",
+        "stars": 2,
+        "label": "Plaga de hielo"
+      }
+    ],
+    "best_element": "ice",
+    "best_element_label": "Hielo",
+    "weak_parts": [
+      "Cabeza",
+      "Espalda",
+      "Patas traseras"
+    ],
+    "locales": [
+      "shrine-ruins",
+      "frost-islands",
+      "jungle"
+    ],
+    "icon": "/img/monsters/MHRise-Zinogre_Icon.png",
+    "is_elder": false,
+    "traps": {
+      "shock": true,
+      "pitfall": true,
+      "flash": true,
+      "note": "Shock + Pitfall OK. Flash si vuela."
+    },
+    "priority": "roster",
+    "tips": [
+      "Elemento recomendado: Hielo.",
+      "Rompe partes débiles primero para abrir ventanas de daño.",
+      "En dúo: uno tankea aggro (SnS) y el otro castiga flancos (DB).",
+      "Captura acelera farm: Shock + Pitfall + Tranq x2."
+    ],
+    "duo": {
+      "sns": {
+        "role": "Frente / guardias / Perfect Rush",
+        "element": "ice",
+        "notes": "Usa Guard Slash / Metsu para Offensive Guard. Abre headlocks."
+      },
+      "db": {
+        "role": "Flanco / Demon Mode / elemental DPS",
+        "element": "ice",
+        "notes": "Cambia a el arma elemental correcta. Spiral Slash + Shrouded Vault."
+      }
+    },
+    "anomaly": {
+      "a4_relevant": false,
+      "notes": "En RC65 ya tenéis A4. Subid Anomaly Research con investigations."
+    },
+    "aliases": [
+      "Zinogre"
+    ]
+  }
+]

@@ -1,0 +1,317 @@
+{
+  "players": [
+    {
+      "id": "p1",
+      "name": "Cazador 1",
+      "weapon": "sns",
+      "weapon_label": "Espada y Escudo",
+      "mr": 70,
+      "color": "#e07020"
+    },
+    {
+      "id": "p2",
+      "name": "Cazador 2",
+      "weapon": "db",
+      "weapon_label": "Doble Daga",
+      "mr": 70,
+      "color": "#2ec4b6"
+    }
+  ],
+  "sns": {
+    "current_focus": "MR70 Offensive Guard Climber → Urgent Valstrax",
+    "progression": [
+      {
+        "id": "sns-mr6-raw",
+        "tier": "Ahora (MR 70)",
+        "name": "Phecda Climber Raw",
+        "weapon": "Phecda's Asterism",
+        "element": "poison/raw",
+        "why": "Mejor escalador raw MR6+. Funciona en casi todo mientras subís a MR70/100.",
+        "armor": [
+          "Piezas MR6 accesibles (Rathalos / Teostra / Malzeno mix)",
+          "Prioriza Attack Boost, Weakness Exploit, Critical Boost",
+          "Guard 3+, Offensive Guard, Handicraft / Protective Polish"
+        ],
+        "skills": [
+          "Attack Boost 4-7",
+          "Weakness Exploit 3",
+          "Critical Boost 3",
+          "Critical Eye 4-7",
+          "Offensive Guard 3",
+          "Guard 3+",
+          "Handicraft / Protective Polish / Speed Sharpening"
+        ],
+        "switch_skills": [
+          "Perfect Rush",
+          "Metsu Shoryugeki",
+          "Guard Slash",
+          "Destroyer Oil"
+        ],
+        "farm": [
+          "Investigaciones A4",
+          "Malzeno / Lunagaron / Espinas",
+          "Decoraciones Attack/Tenderizer"
+        ]
+      },
+      {
+        "id": "sns-bloodlust",
+        "tier": "MR6+ estable",
+        "name": "Chaotic Bloodlust SnS",
+        "weapon": "Lügen / Vérité (Gore Magala)",
+        "element": "dragon/raw",
+        "why": "Bloodlust + Coalescence dan afinidad fácil para dúos largos de anomalía.",
+        "armor": [
+          "Gore Magala pieces",
+          "Weakness Exploit talisman"
+        ],
+        "skills": [
+          "Bloodlust",
+          "Coalescence",
+          "Attack Boost",
+          "Handicraft",
+          "Protective Polish",
+          "Speed Sharpening"
+        ],
+        "switch_skills": [
+          "Perfect Rush",
+          "Shield Charge",
+          "Metsu Shoryugeki"
+        ],
+        "farm": [
+          "Gore Magala",
+          "Chaotic Gore (más adelante)",
+          "Afflicted mats A4"
+        ]
+      },
+      {
+        "id": "sns-elemental",
+        "tier": "Meta dúo elemental",
+        "name": "Elemental SnS Dual Pack",
+        "weapon": "Set por elemento (Fire/Water/Thunder/Ice/Dragon)",
+        "element": "matchup",
+        "why": "En dúo con DB elemental, sincronizar elemento destroza tiempos de caza.",
+        "armor": [
+          "Element Attack 5",
+          "Crit Element",
+          "WEX",
+          "Burst"
+        ],
+        "skills": [
+          "Element Attack 5",
+          "Critical Element",
+          "Weakness Exploit 3",
+          "Burst",
+          "Offensive Guard"
+        ],
+        "switch_skills": [
+          "Elemental Oil variants",
+          "Perfect Rush"
+        ],
+        "farm": [
+          "Armas elementales Risen / anomaly augment"
+        ]
+      },
+      {
+        "id": "sns-endgame",
+        "tier": "Objetivo lejano TU5",
+        "name": "Heaven-Sent Embolden Poison",
+        "weapon": "Phecda's Asterism",
+        "element": "poison",
+        "why": "Endgame raw/poison. Ideal cuando tengáis Amatsu / Risen gear.",
+        "armor": [
+          "Risen Kaiser",
+          "Tempest",
+          "Risen Mizuha",
+          "Virtue/Prudence",
+          "Valstrax Epoch"
+        ],
+        "skills": [
+          "Heaven-Sent",
+          "Embolden",
+          "Guard 5",
+          "Offensive Guard 3",
+          "Attack 7",
+          "WEX 3",
+          "Grinder (S)"
+        ],
+        "switch_skills": [
+          "Guard Slash → Perfect Rush",
+          "Metsu Shoryugeki"
+        ],
+        "farm": [
+          "Amatsu",
+          "Risen elders",
+          "Qurious crafting"
+        ]
+      }
+    ]
+  },
+  "db": {
+    "current_focus": "DB elemental MR70 (hielo primero para Valstrax)",
+    "progression": [
+      {
+        "id": "db-elem-climber",
+        "tier": "Ahora (MR 70)",
+        "name": "Elemental DB Climber",
+        "weapon": "1 arma por elemento (Magma / Mud / Discharge / Daora / Crimson Twinwing)",
+        "element": "matchup",
+        "why": "DB vive del elemental. Llevar las 5 armas cambia peores hunts en faciles.",
+        "armor": [
+          "Mix MR6 con Element Attack 5",
+          "Critical Eye + WEX + Crit Element",
+          "Constitution / Evade Extender / Stamina Surge"
+        ],
+        "skills": [
+          "Element Attack 5",
+          "Critical Element 2-3",
+          "Weakness Exploit 3",
+          "Critical Eye 5-7",
+          "Constitution 3+",
+          "Burst (si hay slot)",
+          "Speed Sharpening / Razor Sharp"
+        ],
+        "switch_skills": [
+          "Spiral Slash",
+          "Shrouded Vault",
+          "Demon Flight",
+          "Feral Demon Mode"
+        ],
+        "farm": [
+          "A4 afflicted mats",
+          "elemental weapon trees",
+          "Hard Element jewels"
+        ],
+        "loadout_by_element": {
+          "fire": "Magma Shredders — Lunagaron, Chaotic Gore, Barioth",
+          "water": "Mud Shredders — Magnamalo, Teostra, Rathalos",
+          "thunder": "Double Discharge — Nargacuga, Mizutsune, Diablos",
+          "ice": "Daora's Ventus — Furious Rajang, Seething Bazel, Valstrax",
+          "dragon": "Crimson Twinwing / Silver Slicers — Malzeno, Gaismagorm, elders"
+        }
+      },
+      {
+        "id": "db-berserk",
+        "tier": "MR10+ confort",
+        "name": "Berserk Elemental DB",
+        "weapon": "Elemental set + Berserk play",
+        "element": "matchup",
+        "why": "Más agresivo en anomalía. Requiere Blood Rite / confort.",
+        "armor": [
+          "Primordial / Risen mixes más adelante"
+        ],
+        "skills": [
+          "Berserk",
+          "Blood Rite",
+          "Element Attack 5",
+          "Constitution",
+          "WEX"
+        ],
+        "switch_skills": [
+          "Shrouded Vault",
+          "Spiral Slash"
+        ],
+        "farm": [
+          "Primordial Malzeno mats (post progreso)"
+        ]
+      },
+      {
+        "id": "db-heaven",
+        "tier": "Objetivo TU5",
+        "name": "Heaven-Sent Dragon Conversion Elemental",
+        "weapon": "Full elemental set",
+        "element": "matchup",
+        "why": "Heaven-Sent 3 = stamina/sharpness free en Demon Mode. Meta dúo.",
+        "armor": [
+          "Tempest 3 + Valstrax Epoch 2"
+        ],
+        "skills": [
+          "Heaven-Sent 3",
+          "Dragon Conversion 2",
+          "Element 5",
+          "Latent Power",
+          "Burst",
+          "WEX"
+        ],
+        "switch_skills": [
+          "Spiral Slash",
+          "Shrouded Vault",
+          "Demon Flight"
+        ],
+        "farm": [
+          "Amatsu",
+          "Risen Valstrax"
+        ]
+      },
+      {
+        "id": "db-blood",
+        "tier": "Anomalía late",
+        "name": "Blood Awakening Comfort DB",
+        "weapon": "Silver Slicers",
+        "element": "dragon",
+        "why": "Brilla vs Bloodblight en investigaciones largas.",
+        "armor": [
+          "Primordial 3 + Risen Kushala 2"
+        ],
+        "skills": [
+          "Blood Awakening 3",
+          "Blood Rite 3",
+          "Partbreaker 3",
+          "Element Exploit",
+          "Constitution"
+        ],
+        "switch_skills": [
+          "Shrouded Vault",
+          "Demon Flight"
+        ],
+        "farm": [
+          "Primordial Malzeno",
+          "Risen Kushala"
+        ]
+      }
+    ]
+  },
+  "shared_priority_skills": [
+    {
+      "name": "Weakness Exploit",
+      "why": "Obligatorio en casi todas las builds."
+    },
+    {
+      "name": "Critical Boost",
+      "why": "Multiplica crits; SnS y DB lo aprovechan mucho."
+    },
+    {
+      "name": "Attack Boost",
+      "why": "Raw siempre útil; DB lo combina con elemental."
+    },
+    {
+      "name": "Burst",
+      "why": "Hits rápidos de SnS/DB activan Burst fácil."
+    },
+    {
+      "name": "Wirebug Whisperer",
+      "why": "Más Wirebugs = más Shrouded Vault / Metsu."
+    },
+    {
+      "name": "Shockproof",
+      "why": "Imprescindible en dúo para no cancelaros."
+    },
+    {
+      "name": "Flinch Free",
+      "why": "Mínimo 1 en multi."
+    },
+    {
+      "name": "Earplugs / Windproof / Tremor",
+      "why": "Comfort según monstruo."
+    }
+  ],
+  "decorations_farm": [
+    "Attack Jewel / Attack Jewel+",
+    "Tenderizer Jewel (WEX)",
+    "Critical Jewel",
+    "Element Jewels / Hard Element",
+    "Physique (Constitution)",
+    "Guardian / Ironwall (SnS Guard)",
+    "Chain Jewel (Burst)",
+    "Shockproof Jewel"
+  ]
+}

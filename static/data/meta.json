@@ -1,0 +1,104 @@
+{
+  "app": "Huntboard Rise",
+  "subtitle": "Companion de misión · MR 70",
+  "game": "Monster Hunter Rise: Sunbreak",
+  "players": [
+    {
+      "id": "p1",
+      "name": "Cazador 1",
+      "weapon": "sns",
+      "weapon_label": "Espada y Escudo",
+      "mr": 70,
+      "color": "#e07020"
+    },
+    {
+      "id": "p2",
+      "name": "Cazador 2",
+      "weapon": "db",
+      "weapon_label": "Doble Daga",
+      "mr": 70,
+      "color": "#2ec4b6"
+    }
+  ],
+  "elements": [
+    {
+      "id": "fire",
+      "label": "Fuego",
+      "color": "#ff5a36"
+    },
+    {
+      "id": "water",
+      "label": "Agua",
+      "color": "#3aa7ff"
+    },
+    {
+      "id": "thunder",
+      "label": "Rayo",
+      "color": "#ffd23f"
+    },
+    {
+      "id": "ice",
+      "label": "Hielo",
+      "color": "#7fe7ff"
+    },
+    {
+      "id": "dragon",
+      "label": "Dragón",
+      "color": "#c45cff"
+    },
+    {
+      "id": "blast",
+      "label": "Explosión",
+      "color": "#ff9f1c"
+    },
+    {
+      "id": "poison",
+      "label": "Veneno",
+      "color": "#9bbb3c"
+    },
+    {
+      "id": "paralysis",
+      "label": "Parálisis",
+      "color": "#f4d35e"
+    },
+    {
+      "id": "sleep",
+      "label": "Sueño",
+      "color": "#90dbf4"
+    }
+  ],
+  "nav": [
+    {
+      "id": "ready",
+      "label": "Misión"
+    },
+    {
+      "id": "set",
+      "label": "Set"
+    },
+    {
+      "id": "dangos",
+      "label": "Dangos"
+    },
+    {
+      "id": "atlas",
+      "label": "Atlas"
+    },
+    {
+      "id": "builds",
+      "label": "Builds"
+    },
+    {
+      "id": "zones",
+      "label": "Zonas"
+    },
+    {
+      "id": "ruta",
+      "label": "Ruta"
+    }
+  ],
+  "roster": {
+    "large_total": 78,
+    "note": "Roster completo Rise + Sunbreak (todos los Title Updates)."
+  }
+}
